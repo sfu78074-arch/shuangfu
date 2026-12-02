@@ -1,14 +1,14 @@
 {
   "schema": 2,
   "year": 2026,
-  "builtAt": "2026-12-01T03:58:24.956Z",
+  "builtAt": "2026-12-02T11:52:42.418Z",
   "archive": {
-    "count": 334,
+    "count": 335,
     "firstExpect": "2026001",
-    "latestExpect": "2026334",
-    "latestOpenTime": "2026-11-30T13:32:32.000Z",
-    "archiveSha256": "b6419aff63c144a09ea9fe5977522b31283ab1b472c67ceeb8d90a0aef46e10f",
-    "sourceSha256": "dbb572f1d4cc06262df1be7172d9f6f49a38e67517ddb023475d76a9b1c0a0ef",
+    "latestExpect": "2026335",
+    "latestOpenTime": "2026-12-01T13:32:32.000Z",
+    "archiveSha256": "85cebf42df884005cbd1c78a885c8698844fa4524d422fac9e18fbfbb512d2f4",
+    "sourceSha256": "ffa316feeb05815c9fe1bedbd5030706150bef51f550dfddefe433af517a9cf9",
     "quality": {
       "duplicates": [],
       "missing": [],
@@ -20,24 +20,24 @@
   "next": {
     "schema": 2,
     "year": 2026,
-    "targetPeriod": 335,
-    "targetExpect": "2026335",
-    "dataThroughExpect": "2026334",
-    "dataThroughPeriod": 334,
-    "sampleSize": 334,
+    "targetPeriod": 336,
+    "targetExpect": "2026336",
+    "dataThroughExpect": "2026335",
+    "dataThroughPeriod": 335,
+    "sampleSize": 335,
     "mappingEra": "2026-horse",
-    "previousSpecial": 24,
-    "previousSpecialZodiac": "羊",
+    "previousSpecial": 22,
+    "previousSpecialZodiac": "鸡",
     "currentSameZodiacRun": {
-      "zodiac": "羊",
+      "zodiac": "鸡",
       "length": 1
     },
     "perZodiac": {
       "鼠": {
-        "omission": 1,
-        "normalizedOmissionScore": 4,
+        "omission": 2,
+        "normalizedOmissionScore": 8,
         "numberCount": 4,
-        "rank": 11,
+        "rank": 10,
         "freq5": 1,
         "freq10": 1,
         "freq20": 3,
@@ -45,10 +45,10 @@
         "previousGap": 9
       },
       "牛": {
-        "omission": 6,
-        "normalizedOmissionScore": 24,
+        "omission": 7,
+        "normalizedOmissionScore": 28,
         "numberCount": 4,
-        "rank": 7,
+        "rank": 6,
         "freq5": 0,
         "freq10": 1,
         "freq20": 1,
@@ -56,10 +56,10 @@
         "previousGap": 21
       },
       "虎": {
-        "omission": 13,
-        "normalizedOmissionScore": 52,
+        "omission": 14,
+        "normalizedOmissionScore": 56,
         "numberCount": 4,
-        "rank": 3,
+        "rank": 2,
         "freq5": 0,
         "freq10": 0,
         "freq20": 2,
@@ -67,8 +67,8 @@
         "previousGap": 2
       },
       "兔": {
-        "omission": 40,
-        "normalizedOmissionScore": 160,
+        "omission": 41,
+        "normalizedOmissionScore": 164,
         "numberCount": 4,
         "rank": 1,
         "freq5": 0,
@@ -78,32 +78,32 @@
         "previousGap": 4
       },
       "龙": {
-        "omission": 9,
-        "normalizedOmissionScore": 36,
+        "omission": 10,
+        "normalizedOmissionScore": 40,
         "numberCount": 4,
-        "rank": 4,
+        "rank": 3,
         "freq5": 0,
-        "freq10": 1,
+        "freq10": 0,
         "freq20": 2,
         "freq30": 3,
         "previousGap": 9
       },
       "蛇": {
-        "omission": 4,
-        "normalizedOmissionScore": 16,
+        "omission": 5,
+        "normalizedOmissionScore": 20,
         "numberCount": 4,
-        "rank": 9,
-        "freq5": 1,
+        "rank": 8,
+        "freq5": 0,
         "freq10": 1,
         "freq20": 3,
-        "freq30": 5,
+        "freq30": 4,
         "previousGap": 12
       },
       "马": {
-        "omission": 2,
-        "normalizedOmissionScore": 10,
+        "omission": 3,
+        "normalizedOmissionScore": 15,
         "numberCount": 5,
-        "rank": 10,
+        "rank": 9,
         "freq5": 2,
         "freq10": 2,
         "freq20": 2,
@@ -111,21 +111,21 @@
         "previousGap": 1
       },
       "羊": {
-        "omission": 0,
-        "normalizedOmissionScore": 0,
+        "omission": 1,
+        "normalizedOmissionScore": 4,
         "numberCount": 4,
-        "rank": 12,
+        "rank": 11,
         "freq5": 1,
         "freq10": 1,
-        "freq20": 2,
+        "freq20": 1,
         "freq30": 2,
         "previousGap": 19
       },
       "猴": {
-        "omission": 8,
-        "normalizedOmissionScore": 32,
+        "omission": 9,
+        "normalizedOmissionScore": 36,
         "numberCount": 4,
-        "rank": 5,
+        "rank": 4,
         "freq5": 0,
         "freq10": 1,
         "freq20": 2,
@@ -133,21 +133,21 @@
         "previousGap": 3
       },
       "鸡": {
-        "omission": 23,
-        "normalizedOmissionScore": 92,
+        "omission": 0,
+        "normalizedOmissionScore": 0,
         "numberCount": 4,
-        "rank": 2,
-        "freq5": 0,
-        "freq10": 0,
-        "freq20": 0,
-        "freq30": 3,
-        "previousGap": 1
+        "rank": 12,
+        "freq5": 1,
+        "freq10": 1,
+        "freq20": 1,
+        "freq30": 4,
+        "previousGap": 24
       },
       "狗": {
-        "omission": 7,
-        "normalizedOmissionScore": 28,
+        "omission": 8,
+        "normalizedOmissionScore": 32,
         "numberCount": 4,
-        "rank": 6,
+        "rank": 5,
         "freq5": 0,
         "freq10": 1,
         "freq20": 1,
@@ -155,10 +155,10 @@
         "previousGap": 23
       },
       "猪": {
-        "omission": 5,
-        "normalizedOmissionScore": 20,
+        "omission": 6,
+        "normalizedOmissionScore": 24,
         "numberCount": 4,
-        "rank": 8,
+        "rank": 7,
         "freq5": 0,
         "freq10": 1,
         "freq20": 2,
@@ -169,72 +169,72 @@
     "ranked": [
       {
         "zodiac": "兔",
-        "omission": 40,
+        "omission": 41,
         "numberCount": 4,
-        "score": 160
-      },
-      {
-        "zodiac": "鸡",
-        "omission": 23,
-        "numberCount": 4,
-        "score": 92
+        "score": 164
       },
       {
         "zodiac": "虎",
-        "omission": 13,
+        "omission": 14,
         "numberCount": 4,
-        "score": 52
+        "score": 56
       },
       {
         "zodiac": "龙",
+        "omission": 10,
+        "numberCount": 4,
+        "score": 40
+      },
+      {
+        "zodiac": "猴",
         "omission": 9,
         "numberCount": 4,
         "score": 36
       },
       {
-        "zodiac": "猴",
+        "zodiac": "狗",
         "omission": 8,
         "numberCount": 4,
         "score": 32
       },
       {
-        "zodiac": "狗",
+        "zodiac": "牛",
         "omission": 7,
         "numberCount": 4,
         "score": 28
       },
       {
-        "zodiac": "牛",
+        "zodiac": "猪",
         "omission": 6,
         "numberCount": 4,
         "score": 24
       },
       {
-        "zodiac": "猪",
+        "zodiac": "蛇",
         "omission": 5,
         "numberCount": 4,
         "score": 20
       },
       {
-        "zodiac": "蛇",
-        "omission": 4,
-        "numberCount": 4,
-        "score": 16
-      },
-      {
         "zodiac": "马",
-        "omission": 2,
+        "omission": 3,
         "numberCount": 5,
-        "score": 10
+        "score": 15
       },
       {
         "zodiac": "鼠",
+        "omission": 2,
+        "numberCount": 4,
+        "score": 8
+      },
+      {
+        "zodiac": "羊",
         "omission": 1,
         "numberCount": 4,
         "score": 4
       },
       {
-        "zodiac": "羊",
+        "zodiac": "鸡",
         "omission": 0,
         "numberCount": 4,
         "score": 0
@@ -243,95 +243,95 @@
     "candidates": {
       "2": [
         "兔",
-        "鸡"
+        "虎"
       ],
       "3": [
         "兔",
-        "鸡",
-        "虎"
-      ],
-      "4": [
-        "兔",
-        "鸡",
         "虎",
         "龙"
       ],
-      "5": [
+      "4": [
         "兔",
-        "鸡",
         "虎",
         "龙",
         "猴"
       ],
-      "6": [
+      "5": [
         "兔",
-        "鸡",
         "虎",
         "龙",
         "猴",
         "狗"
+      ],
+      "6": [
+        "兔",
+        "虎",
+        "龙",
+        "猴",
+        "狗",
+        "牛"
       ]
     }
   },
   "walkForwardBacktest": [
     {
       "n": 2,
-      "tested": 257,
-      "hits": 49,
-      "hitRate": 0.19066147859922178,
-      "theoreticalBaseline": 0.16517112681648466,
-      "edge": 0.02549035178273712,
-      "recent100": 0.24,
-      "recent50": 0.28,
-      "recent30": 0.3,
+      "tested": 258,
+      "hits": 50,
+      "hitRate": 0.1937984496124031,
+      "theoreticalBaseline": 0.16516373991456978,
+      "edge": 0.028634709697833327,
+      "recent100": 0.25,
+      "recent50": 0.3,
+      "recent30": 0.3333333333333333,
       "maxConsecutiveMisses": 15
     },
     {
       "n": 3,
-      "tested": 257,
-      "hits": 85,
-      "hitRate": 0.33073929961089493,
-      "theoreticalBaseline": 0.2487096005717464,
-      "edge": 0.08202969903914853,
-      "recent100": 0.35,
-      "recent50": 0.32,
-      "recent30": 0.36666666666666664,
+      "tested": 258,
+      "hits": 86,
+      "hitRate": 0.3333333333333333,
+      "theoreticalBaseline": 0.24869482676791665,
+      "edge": 0.08463850656541666,
+      "recent100": 0.36,
+      "recent50": 0.34,
+      "recent30": 0.4,
       "maxConsecutiveMisses": 10
     },
     {
       "n": 4,
-      "tested": 257,
-      "hits": 107,
-      "hitRate": 0.4163424124513619,
-      "theoreticalBaseline": 0.3314539823711579,
-      "edge": 0.08488843008020397,
-      "recent100": 0.42,
+      "tested": 258,
+      "hits": 108,
+      "hitRate": 0.4186046511627907,
+      "theoreticalBaseline": 0.33143489954121114,
+      "edge": 0.08716975162157958,
+      "recent100": 0.43,
       "recent50": 0.42,
-      "recent30": 0.43333333333333335,
+      "recent30": 0.4666666666666667,
       "maxConsecutiveMisses": 6
     },
     {
       "n": 5,
-      "tested": 257,
-      "hits": 125,
-      "hitRate": 0.48638132295719844,
-      "theoreticalBaseline": 0.4143571825617423,
-      "edge": 0.07202414039545613,
-      "recent100": 0.47,
+      "tested": 258,
+      "hits": 126,
+      "hitRate": 0.4883720930232558,
+      "theoreticalBaseline": 0.41433317513051904,
+      "edge": 0.07403891789273676,
+      "recent100": 0.48,
       "recent50": 0.46,
-      "recent30": 0.5,
+      "recent30": 0.5333333333333333,
       "maxConsecutiveMisses": 6
     },
     {
       "n": 6,
-      "tested": 257,
-      "hits": 147,
-      "hitRate": 0.5719844357976653,
-      "theoreticalBaseline": 0.49765742873024715,
-      "edge": 0.07432700706741818,
-      "recent100": 0.54,
+      "tested": 258,
+      "hits": 148,
+      "hitRate": 0.5736434108527132,
+      "theoreticalBaseline": 0.49762695775984833,
+      "edge": 0.07601645309286487,
+      "recent100": 0.55,
       "recent50": 0.54,
-      "recent30": 0.5666666666666667,
+      "recent30": 0.6,
       "maxConsecutiveMisses": 5
     }
   ],
