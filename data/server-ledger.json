@@ -12007,6 +12007,180 @@
         "attempt": "1",
         "commit": "3f2ae108b4e1a3bafc4c0011b60fac7e4a0001dd"
       }
+    },
+    {
+      "schema": 3,
+      "id": "2026:342:S4.5",
+      "year": 2026,
+      "period": 342,
+      "model": "S4.5",
+      "rule": "S45-S3-and-six-cold-v1",
+      "source": "server",
+      "createdAt": "2026-12-07T15:12:03.479Z",
+      "cutoffAt": "2026-12-08T12:30:00.000Z",
+      "dataThrough": 341,
+      "historySignature": "9c666e8a",
+      "historySha256": "dc37ef1788a12df96b727290b1521c404361aad469c4832b36c1a7c912d35f36",
+      "prediction": {
+        "one": [
+          29
+        ],
+        "three": [
+          29,
+          27,
+          7
+        ],
+        "sixn": [
+          29,
+          27,
+          7,
+          24,
+          30,
+          2
+        ],
+        "nine": [
+          29,
+          27,
+          7,
+          24,
+          30,
+          2,
+          47,
+          45,
+          35
+        ],
+        "four": [
+          "鼠",
+          "蛇",
+          "马",
+          "虎"
+        ],
+        "six": [
+          "狗",
+          "猴",
+          "虎",
+          "猪",
+          "兔",
+          "龙"
+        ]
+      },
+      "control": {
+        "plan": "LOCAL-2026-266-365-v1",
+        "period": 342,
+        "rule": "UNIFORM-49-12-v1",
+        "createdAt": "2026-12-07T15:12:03.479Z",
+        "prediction": {
+          "nine": [
+            13,
+            32,
+            11,
+            29,
+            5,
+            20,
+            25,
+            21,
+            35
+          ],
+          "four": [
+            "羊",
+            "兔",
+            "牛",
+            "马"
+          ]
+        }
+      },
+      "run": {
+        "id": "47851057193",
+        "attempt": "1",
+        "commit": "c0aaae540450666ce82d3f4b7d496b94b503a665"
+      }
+    },
+    {
+      "schema": 3,
+      "id": "2026:342:S4.6",
+      "year": 2026,
+      "period": 342,
+      "model": "S4.6",
+      "rule": "NUM-LOCK1-20260903|ZOD-LOCK1-20260906",
+      "source": "server",
+      "createdAt": "2026-12-07T15:12:03.479Z",
+      "cutoffAt": "2026-12-08T12:30:00.000Z",
+      "dataThrough": 341,
+      "historySignature": "9c666e8a",
+      "historySha256": "dc37ef1788a12df96b727290b1521c404361aad469c4832b36c1a7c912d35f36",
+      "prediction": {
+        "one": [
+          14
+        ],
+        "three": [
+          29,
+          27,
+          7
+        ],
+        "sixn": [
+          29,
+          27,
+          7,
+          14,
+          30,
+          47
+        ],
+        "nine": [
+          29,
+          27,
+          7,
+          14,
+          22,
+          47,
+          24,
+          30,
+          2
+        ],
+        "four": [
+          "猪",
+          "狗",
+          "猴",
+          "虎"
+        ],
+        "six": [
+          "猪",
+          "狗",
+          "猴",
+          "虎",
+          "兔",
+          "龙"
+        ]
+      },
+      "control": {
+        "plan": "LOCAL-2026-266-365-v1",
+        "period": 342,
+        "rule": "UNIFORM-49-12-v1",
+        "createdAt": "2026-12-07T15:12:03.479Z",
+        "prediction": {
+          "nine": [
+            13,
+            32,
+            11,
+            29,
+            5,
+            20,
+            25,
+            21,
+            35
+          ],
+          "four": [
+            "羊",
+            "兔",
+            "牛",
+            "马"
+          ]
+        }
+      },
+      "run": {
+        "id": "47851057193",
+        "attempt": "1",
+        "commit": "c0aaae540450666ce82d3f4b7d496b94b503a665"
+      }
     }
   ],
   "draws": [
@@ -16429,10 +16603,23 @@
       ],
       "special": 27,
       "openTime": "2026-12-06T13:32:32.000Z"
+    },
+    {
+      "period": 341,
+      "regular": [
+        28,
+        1,
+        43,
+        31,
+        42,
+        10
+      ],
+      "special": 4,
+      "openTime": "2026-12-07T13:32:32.000Z"
     }
   ],
-  "checkedAt": "2026-12-07T03:26:13.182Z",
-  "latest": 340,
+  "checkedAt": "2026-12-07T15:12:03.479Z",
+  "latest": 341,
   "status": "recorded",
   "startedAt": "2026-09-28T13:49:56.589Z"
 }
