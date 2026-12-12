@@ -12077,119 +12077,292 @@
           ]
         }
       },
+      "resolved": {
+        "resolvedAt": "2026-12-12T06:37:12.467Z",
+        "actualSpecial": 46,
+        "actualZodiac": "鸡",
+        "hits": {
+          "baseline": {
+            "2": false,
+            "3": false,
+            "4": false,
+            "5": false,
+            "6": true
+          },
+          "cold": {
+            "2": false,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true
+          },
+          "meta": {
+            "2": false,
+            "3": false,
+            "4": false,
+            "5": false,
+            "6": true
+          },
+          "optimized": {
+            "2": false,
+            "3": false,
+            "4": false,
+            "5": false,
+            "6": true
+          }
+        }
+      }
+    },
+    {
+      "schema": 1,
+      "targetExpect": "2026346",
+      "targetPeriod": 346,
+      "dataThrough": "2026345",
+      "createdAt": "2026-12-12T06:37:12.468Z",
+      "archiveSha256": "98d248aa308b723ad3fe74f6b52844ed1b2cab3260f394ff87bff9ff36316645",
+      "models": {
+        "baseline": {
+          "2": [
+            "虎",
+            "猴"
+          ],
+          "3": [
+            "虎",
+            "猴",
+            "狗"
+          ],
+          "4": [
+            "虎",
+            "猴",
+            "狗",
+            "猪"
+          ],
+          "5": [
+            "虎",
+            "猴",
+            "狗",
+            "猪",
+            "鼠"
+          ],
+          "6": [
+            "虎",
+            "猴",
+            "狗",
+            "猪",
+            "鼠",
+            "牛"
+          ]
+        },
+        "cold": {
+          "2": [
+            "狗",
+            "虎"
+          ],
+          "3": [
+            "狗",
+            "虎",
+            "猴"
+          ],
+          "4": [
+            "狗",
+            "虎",
+            "猴",
+            "猪"
+          ],
+          "5": [
+            "狗",
+            "虎",
+            "猴",
+            "猪",
+            "兔"
+          ],
+          "6": [
+            "狗",
+            "虎",
+            "猴",
+            "猪",
+            "兔",
+            "鼠"
+          ]
+        },
+        "meta": {
+          "2": [
+            "虎",
+            "猴"
+          ],
+          "3": [
+            "虎",
+            "猴",
+            "狗"
+          ],
+          "4": [
+            "虎",
+            "猴",
+            "狗",
+            "猪"
+          ],
+          "5": [
+            "虎",
+            "猴",
+            "狗",
+            "猪",
+            "鼠"
+          ],
+          "6": [
+            "虎",
+            "猴",
+            "狗",
+            "猪",
+            "鼠",
+            "牛"
+          ]
+        },
+        "optimized": {
+          "2": [
+            "狗",
+            "虎"
+          ],
+          "3": [
+            "虎",
+            "猴",
+            "狗"
+          ],
+          "4": [
+            "虎",
+            "猴",
+            "狗",
+            "猪"
+          ],
+          "5": [
+            "虎",
+            "猴",
+            "狗",
+            "猪",
+            "鼠"
+          ],
+          "6": [
+            "虎",
+            "猴",
+            "狗",
+            "猪",
+            "鼠",
+            "牛"
+          ]
+        }
+      },
       "resolved": null
     }
   ],
-  "updatedAt": "2026-12-11T06:40:20.054Z",
-  "latestArchived": "2026344",
-  "nextTarget": "2026345",
+  "updatedAt": "2026-12-12T06:37:12.468Z",
+  "latestArchived": "2026345",
+  "nextTarget": "2026346",
   "summary": {
     "baseline": {
       "2": {
-        "resolved": 69,
+        "resolved": 70,
         "hits": 17,
-        "hitRate": 0.2463768115942029
+        "hitRate": 0.24285714285714285
       },
       "3": {
-        "resolved": 69,
+        "resolved": 70,
         "hits": 22,
-        "hitRate": 0.3188405797101449
+        "hitRate": 0.3142857142857143
       },
       "4": {
-        "resolved": 69,
+        "resolved": 70,
         "hits": 27,
-        "hitRate": 0.391304347826087
+        "hitRate": 0.38571428571428573
       },
       "5": {
-        "resolved": 69,
+        "resolved": 70,
         "hits": 31,
-        "hitRate": 0.4492753623188406
+        "hitRate": 0.44285714285714284
       },
       "6": {
-        "resolved": 69,
-        "hits": 36,
-        "hitRate": 0.5217391304347826
+        "resolved": 70,
+        "hits": 37,
+        "hitRate": 0.5285714285714286
       }
     },
     "cold": {
       "2": {
-        "resolved": 69,
+        "resolved": 70,
         "hits": 16,
-        "hitRate": 0.2318840579710145
+        "hitRate": 0.22857142857142856
       },
       "3": {
-        "resolved": 69,
-        "hits": 24,
-        "hitRate": 0.34782608695652173
+        "resolved": 70,
+        "hits": 25,
+        "hitRate": 0.35714285714285715
       },
       "4": {
-        "resolved": 69,
-        "hits": 29,
-        "hitRate": 0.42028985507246375
+        "resolved": 70,
+        "hits": 30,
+        "hitRate": 0.42857142857142855
       },
       "5": {
-        "resolved": 69,
-        "hits": 34,
-        "hitRate": 0.4927536231884058
+        "resolved": 70,
+        "hits": 35,
+        "hitRate": 0.5
       },
       "6": {
-        "resolved": 69,
-        "hits": 37,
-        "hitRate": 0.5362318840579711
+        "resolved": 70,
+        "hits": 38,
+        "hitRate": 0.5428571428571428
       }
     },
     "meta": {
       "2": {
-        "resolved": 69,
+        "resolved": 70,
         "hits": 17,
-        "hitRate": 0.2463768115942029
+        "hitRate": 0.24285714285714285
       },
       "3": {
-        "resolved": 69,
+        "resolved": 70,
         "hits": 22,
-        "hitRate": 0.3188405797101449
+        "hitRate": 0.3142857142857143
       },
       "4": {
-        "resolved": 69,
+        "resolved": 70,
         "hits": 26,
-        "hitRate": 0.37681159420289856
+        "hitRate": 0.37142857142857144
       },
       "5": {
-        "resolved": 69,
+        "resolved": 70,
         "hits": 32,
-        "hitRate": 0.463768115942029
+        "hitRate": 0.45714285714285713
       },
       "6": {
-        "resolved": 69,
-        "hits": 36,
-        "hitRate": 0.5217391304347826
+        "resolved": 70,
+        "hits": 37,
+        "hitRate": 0.5285714285714286
       }
     },
     "optimized": {
       "2": {
-        "resolved": 69,
+        "resolved": 70,
         "hits": 16,
-        "hitRate": 0.2318840579710145
+        "hitRate": 0.22857142857142856
       },
       "3": {
-        "resolved": 69,
+        "resolved": 70,
         "hits": 22,
-        "hitRate": 0.3188405797101449
+        "hitRate": 0.3142857142857143
       },
       "4": {
-        "resolved": 69,
+        "resolved": 70,
         "hits": 27,
-        "hitRate": 0.391304347826087
+        "hitRate": 0.38571428571428573
       },
       "5": {
-        "resolved": 69,
+        "resolved": 70,
         "hits": 31,
-        "hitRate": 0.4492753623188406
+        "hitRate": 0.44285714285714284
       },
       "6": {
-        "resolved": 69,
-        "hits": 36,
-        "hitRate": 0.5217391304347826
+        "resolved": 70,
+        "hits": 37,
+        "hitRate": 0.5285714285714286
       }
     }
   }
