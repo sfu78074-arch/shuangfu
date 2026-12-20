@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "year": 2026,
-  "builtAt": "2026-12-19T17:43:36.846Z",
-  "dataThrough": "2026353",
+  "builtAt": "2026-12-20T17:51:00.932Z",
+  "dataThrough": "2026354",
   "testStart": "2026078",
-  "tested": 276,
+  "tested": 277,
   "models": {
     "omission": {
       "2": {
-        "tested": 276,
+        "tested": 277,
         "hits": 54,
-        "hitRate": 0.1956521739130435,
-        "theoreticalBaseline": 0.16503992901508352,
-        "edge": 0.030612244897959967,
+        "hitRate": 0.19494584837545126,
+        "theoreticalBaseline": 0.16503352243424368,
+        "edge": 0.029912325941207574,
         "recent100": 0.23,
         "recent50": 0.28,
         "recent30": 0.23333333333333334,
@@ -29,22 +29,22 @@
           "maxConsecutiveMisses": 15
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 31,
-          "hitRate": 0.2246376811594203,
-          "theoreticalBaseline": 0.1656314699792958,
-          "edge": 0.0590062111801245,
+          "hitRate": 0.22302158273381295,
+          "theoreticalBaseline": 0.16561444721773572,
+          "edge": 0.057407135516077235,
           "recent100": 0.23,
           "recent50": 0.28,
           "recent30": 0.23333333333333334,
           "maxConsecutiveMisses": 11
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 30,
-          "hitRate": 0.24390243902439024,
-          "theoreticalBaseline": 0.16592002654720417,
-          "edge": 0.07798241247718607,
+          "hitRate": 0.24193548387096775,
+          "theoreticalBaseline": 0.16589861751152063,
+          "edge": 0.07603686635944712,
           "recent100": 0.23,
           "recent50": 0.28,
           "recent30": 0.23333333333333334,
@@ -52,11 +52,11 @@
         }
       },
       "3": {
-        "tested": 276,
+        "tested": 277,
         "hits": 91,
-        "hitRate": 0.32971014492753625,
-        "theoreticalBaseline": 0.24844720496894435,
-        "edge": 0.0812629399585919,
+        "hitRate": 0.3285198555956679,
+        "theoreticalBaseline": 0.24843439180726468,
+        "edge": 0.0800854637884032,
         "recent100": 0.32,
         "recent50": 0.34,
         "recent30": 0.3333333333333333,
@@ -73,22 +73,22 @@
           "maxConsecutiveMisses": 7
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 47,
-          "hitRate": 0.34057971014492755,
-          "theoreticalBaseline": 0.24948240165631508,
-          "edge": 0.09109730848861247,
+          "hitRate": 0.3381294964028777,
+          "theoreticalBaseline": 0.2494494200557925,
+          "edge": 0.08868007634708522,
           "recent100": 0.32,
           "recent50": 0.34,
           "recent30": 0.3333333333333333,
           "maxConsecutiveMisses": 10
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 45,
-          "hitRate": 0.36585365853658536,
-          "theoreticalBaseline": 0.2500414800066372,
-          "edge": 0.11581217852994818,
+          "hitRate": 0.3629032258064516,
+          "theoreticalBaseline": 0.2500000000000004,
+          "edge": 0.11290322580645124,
           "recent100": 0.32,
           "recent50": 0.34,
           "recent30": 0.3333333333333333,
@@ -96,11 +96,11 @@
         }
       },
       "4": {
-        "tested": 276,
+        "tested": 277,
         "hits": 113,
-        "hitRate": 0.40942028985507245,
-        "theoreticalBaseline": 0.3311150547175384,
-        "edge": 0.07830523513753407,
+        "hitRate": 0.40794223826714804,
+        "theoreticalBaseline": 0.3311721800633603,
+        "edge": 0.07677005820378774,
         "recent100": 0.38,
         "recent50": 0.38,
         "recent30": 0.3333333333333333,
@@ -117,22 +117,22 @@
           "maxConsecutiveMisses": 6
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 55,
-          "hitRate": 0.39855072463768115,
-          "theoreticalBaseline": 0.33259390712806786,
-          "edge": 0.0659568175096133,
+          "hitRate": 0.39568345323741005,
+          "theoreticalBaseline": 0.3326971076200257,
+          "edge": 0.06298634561738436,
           "recent100": 0.38,
           "recent50": 0.38,
           "recent30": 0.3333333333333333,
           "maxConsecutiveMisses": 6
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 52,
-          "hitRate": 0.42276422764227645,
-          "theoreticalBaseline": 0.3333333333333328,
-          "edge": 0.08943089430894363,
+          "hitRate": 0.41935483870967744,
+          "theoreticalBaseline": 0.3334430546412108,
+          "edge": 0.08591178406846661,
           "recent100": 0.38,
           "recent50": 0.38,
           "recent30": 0.3333333333333333,
@@ -140,11 +140,11 @@
         }
       },
       "5": {
-        "tested": 276,
+        "tested": 277,
         "hits": 133,
-        "hitRate": 0.48188405797101447,
-        "theoreticalBaseline": 0.4141526175687686,
-        "edge": 0.06773144040224588,
+        "hitRate": 0.48014440433212996,
+        "theoreticalBaseline": 0.4142046710380923,
+        "edge": 0.06593973329403768,
         "recent100": 0.45,
         "recent50": 0.46,
         "recent30": 0.4666666666666667,
@@ -161,22 +161,22 @@
           "maxConsecutiveMisses": 6
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 64,
-          "hitRate": 0.463768115942029,
-          "theoreticalBaseline": 0.41540964211771647,
-          "edge": 0.04835847382431252,
+          "hitRate": 0.460431654676259,
+          "theoreticalBaseline": 0.4155043312288943,
+          "edge": 0.04492732344736472,
           "recent100": 0.45,
           "recent50": 0.46,
           "recent30": 0.4666666666666667,
           "maxConsecutiveMisses": 5
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 59,
-          "hitRate": 0.4796747967479675,
-          "theoreticalBaseline": 0.4162933466069353,
-          "edge": 0.06338145014103219,
+          "hitRate": 0.47580645161290325,
+          "theoreticalBaseline": 0.41639236339697155,
+          "edge": 0.05941408821593169,
           "recent100": 0.45,
           "recent50": 0.46,
           "recent30": 0.4666666666666667,
@@ -184,11 +184,11 @@
         }
       },
       "6": {
-        "tested": 276,
+        "tested": 277,
         "hits": 158,
-        "hitRate": 0.572463768115942,
-        "theoreticalBaseline": 0.49763383614315315,
-        "edge": 0.07482993197278887,
+        "hitRate": 0.5703971119133574,
+        "theoreticalBaseline": 0.49767921609076865,
+        "edge": 0.07271789582258875,
         "recent100": 0.55,
         "recent50": 0.58,
         "recent30": 0.6333333333333333,
@@ -205,22 +205,22 @@
           "maxConsecutiveMisses": 4
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 77,
-          "hitRate": 0.5579710144927537,
-          "theoreticalBaseline": 0.4985211475894708,
-          "edge": 0.059449866903282855,
+          "hitRate": 0.5539568345323741,
+          "theoreticalBaseline": 0.4986051974746735,
+          "edge": 0.055351637057700576,
           "recent100": 0.55,
           "recent50": 0.58,
           "recent30": 0.6333333333333333,
           "maxConsecutiveMisses": 5
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 70,
-          "hitRate": 0.5691056910569106,
-          "theoreticalBaseline": 0.4995851999336323,
-          "edge": 0.06952049112327824,
+          "hitRate": 0.5645161290322581,
+          "theoreticalBaseline": 0.4996708360763663,
+          "edge": 0.06484529295589181,
           "recent100": 0.55,
           "recent50": 0.58,
           "recent30": 0.6333333333333333,
@@ -230,11 +230,11 @@
     },
     "cold": {
       "2": {
-        "tested": 276,
+        "tested": 277,
         "hits": 62,
-        "hitRate": 0.2246376811594203,
-        "theoreticalBaseline": 0.16444838805087167,
-        "edge": 0.06018929310854862,
+        "hitRate": 0.22382671480144403,
+        "theoreticalBaseline": 0.16444411699697845,
+        "edge": 0.05938259780446559,
         "recent100": 0.22,
         "recent50": 0.22,
         "recent30": 0.2,
@@ -251,22 +251,22 @@
           "maxConsecutiveMisses": 15
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 30,
-          "hitRate": 0.21739130434782608,
-          "theoreticalBaseline": 0.16489204377403105,
-          "edge": 0.05249926057379503,
+          "hitRate": 0.2158273381294964,
+          "theoreticalBaseline": 0.1648803406254585,
+          "edge": 0.05094699750403789,
           "recent100": 0.22,
           "recent50": 0.22,
           "recent30": 0.2,
           "maxConsecutiveMisses": 11
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 28,
-          "hitRate": 0.22764227642276422,
-          "theoreticalBaseline": 0.16509042641446808,
-          "edge": 0.06255185000829613,
+          "hitRate": 0.22580645161290322,
+          "theoreticalBaseline": 0.16507570770243568,
+          "edge": 0.06073074391046754,
           "recent100": 0.22,
           "recent50": 0.22,
           "recent30": 0.2,
@@ -274,11 +274,11 @@
         }
       },
       "3": {
-        "tested": 276,
+        "tested": 277,
         "hits": 89,
-        "hitRate": 0.322463768115942,
-        "theoreticalBaseline": 0.24866903283052372,
-        "edge": 0.0737947352854183,
+        "hitRate": 0.3212996389891697,
+        "theoreticalBaseline": 0.24865541884623907,
+        "edge": 0.07264422014293062,
         "recent100": 0.35,
         "recent50": 0.4,
         "recent30": 0.36666666666666664,
@@ -295,22 +295,22 @@
           "maxConsecutiveMisses": 8
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 45,
-          "hitRate": 0.32608695652173914,
-          "theoreticalBaseline": 0.2499260573794739,
-          "edge": 0.07616089914226523,
+          "hitRate": 0.3237410071942446,
+          "theoreticalBaseline": 0.2498898840111588,
+          "edge": 0.07385112318308579,
           "recent100": 0.35,
           "recent50": 0.4,
           "recent30": 0.36666666666666664,
           "maxConsecutiveMisses": 9
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 43,
-          "hitRate": 0.34959349593495936,
-          "theoreticalBaseline": 0.2505392400862789,
-          "edge": 0.09905425584868044,
+          "hitRate": 0.3467741935483871,
+          "theoreticalBaseline": 0.2504937458854514,
+          "edge": 0.0962804476629357,
           "recent100": 0.35,
           "recent50": 0.4,
           "recent30": 0.36666666666666664,
@@ -318,11 +318,11 @@
         }
       },
       "4": {
-        "tested": 276,
+        "tested": 277,
         "hits": 104,
-        "hitRate": 0.37681159420289856,
-        "theoreticalBaseline": 0.331484767820171,
-        "edge": 0.04532682638272756,
+        "hitRate": 0.37545126353790614,
+        "theoreticalBaseline": 0.3314668827819931,
+        "edge": 0.043984380755913044,
         "recent100": 0.42,
         "recent50": 0.48,
         "recent30": 0.5,
@@ -339,22 +339,22 @@
           "maxConsecutiveMisses": 8
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 54,
-          "hitRate": 0.391304347826087,
-          "theoreticalBaseline": 0.3333333333333325,
-          "edge": 0.05797101449275449,
+          "hitRate": 0.38848920863309355,
+          "theoreticalBaseline": 0.33328439289384737,
+          "edge": 0.05520481573924618,
           "recent100": 0.42,
           "recent50": 0.48,
           "recent30": 0.5,
           "maxConsecutiveMisses": 6
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 51,
-          "hitRate": 0.4146341463414634,
-          "theoreticalBaseline": 0.33416293346606873,
-          "edge": 0.08047121287539466,
+          "hitRate": 0.4112903225806452,
+          "theoreticalBaseline": 0.33410138248847865,
+          "edge": 0.07718894009216654,
           "recent100": 0.42,
           "recent50": 0.48,
           "recent30": 0.5,
@@ -362,12 +362,12 @@
         }
       },
       "5": {
-        "tested": 276,
+        "tested": 277,
         "hits": 125,
-        "hitRate": 0.4528985507246377,
-        "theoreticalBaseline": 0.41415261756876853,
-        "edge": 0.03874593315586916,
-        "recent100": 0.49,
+        "hitRate": 0.45126353790613716,
+        "theoreticalBaseline": 0.4141309953584341,
+        "edge": 0.03713254254770304,
+        "recent100": 0.48,
         "recent50": 0.5,
         "recent30": 0.5333333333333333,
         "maxConsecutiveMisses": 8,
@@ -383,36 +383,36 @@
           "maxConsecutiveMisses": 8
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 66,
-          "hitRate": 0.4782608695652174,
-          "theoreticalBaseline": 0.41629695356403407,
-          "edge": 0.06196391600118334,
-          "recent100": 0.49,
+          "hitRate": 0.4748201438848921,
+          "theoreticalBaseline": 0.4162384378211714,
+          "edge": 0.05858170606372065,
+          "recent100": 0.48,
           "recent50": 0.5,
           "recent30": 0.5333333333333333,
           "maxConsecutiveMisses": 4
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 62,
-          "hitRate": 0.5040650406504065,
-          "theoreticalBaseline": 0.41728886676621846,
-          "edge": 0.08677617388418801,
-          "recent100": 0.49,
+          "hitRate": 0.5,
+          "theoreticalBaseline": 0.4172152732060564,
+          "edge": 0.08278472679394361,
+          "recent100": 0.48,
           "recent50": 0.5,
           "recent30": 0.5333333333333333,
           "maxConsecutiveMisses": 4
         }
       },
       "6": {
-        "tested": 276,
+        "tested": 277,
         "hits": 153,
-        "hitRate": 0.5543478260869565,
-        "theoreticalBaseline": 0.4970422951789414,
-        "edge": 0.057305530908015156,
-        "recent100": 0.53,
-        "recent50": 0.52,
+        "hitRate": 0.5523465703971119,
+        "theoreticalBaseline": 0.4970161349738454,
+        "edge": 0.05533043542326649,
+        "recent100": 0.52,
+        "recent50": 0.5,
         "recent30": 0.5333333333333333,
         "maxConsecutiveMisses": 6,
         "firstHalf": {
@@ -427,24 +427,24 @@
           "maxConsecutiveMisses": 6
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 78,
-          "hitRate": 0.5652173913043478,
-          "theoreticalBaseline": 0.4989648033126297,
-          "edge": 0.06625258799171807,
-          "recent100": 0.53,
-          "recent50": 0.52,
+          "hitRate": 0.5611510791366906,
+          "theoreticalBaseline": 0.49889884011158453,
+          "edge": 0.06225223902510607,
+          "recent100": 0.52,
+          "recent50": 0.5,
           "recent30": 0.5333333333333333,
           "maxConsecutiveMisses": 3
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 71,
-          "hitRate": 0.5772357723577236,
-          "theoreticalBaseline": 0.5000829600132741,
-          "edge": 0.07715281234444948,
-          "recent100": 0.53,
-          "recent50": 0.52,
+          "hitRate": 0.5725806451612904,
+          "theoreticalBaseline": 0.5000000000000006,
+          "edge": 0.07258064516128981,
+          "recent100": 0.52,
+          "recent50": 0.5,
           "recent30": 0.5333333333333333,
           "maxConsecutiveMisses": 3
         }
@@ -452,11 +452,11 @@
     },
     "hazard": {
       "2": {
-        "tested": 276,
+        "tested": 277,
         "hits": 57,
-        "hitRate": 0.20652173913043478,
-        "theoreticalBaseline": 0.1657793552203483,
-        "edge": 0.04074238391008647,
+        "hitRate": 0.20577617328519857,
+        "theoreticalBaseline": 0.1657702792308252,
+        "edge": 0.04000589405437335,
         "recent100": 0.22,
         "recent50": 0.22,
         "recent30": 0.16666666666666666,
@@ -473,22 +473,22 @@
           "maxConsecutiveMisses": 14
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 32,
-          "hitRate": 0.2318840579710145,
-          "theoreticalBaseline": 0.16651878142561347,
-          "edge": 0.06536527654540103,
+          "hitRate": 0.2302158273381295,
+          "theoreticalBaseline": 0.1664953751284684,
+          "edge": 0.0637204522096611,
           "recent100": 0.22,
           "recent50": 0.22,
           "recent30": 0.16666666666666666,
           "maxConsecutiveMisses": 11
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 29,
-          "hitRate": 0.23577235772357724,
-          "theoreticalBaseline": 0.16691554670648737,
-          "edge": 0.06885681101708988,
+          "hitRate": 0.23387096774193547,
+          "theoreticalBaseline": 0.1668861092824225,
+          "edge": 0.06698485845951296,
           "recent100": 0.22,
           "recent50": 0.22,
           "recent30": 0.16666666666666666,
@@ -496,11 +496,11 @@
         }
       },
       "3": {
-        "tested": 276,
+        "tested": 277,
         "hits": 87,
-        "hitRate": 0.31521739130434784,
-        "theoreticalBaseline": 0.24903874593315603,
-        "edge": 0.06617864537119181,
+        "hitRate": 0.3140794223826715,
+        "theoreticalBaseline": 0.24902379724452975,
+        "edge": 0.06505562513814175,
         "recent100": 0.32,
         "recent50": 0.28,
         "recent30": 0.2,
@@ -517,22 +517,22 @@
           "maxConsecutiveMisses": 12
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 48,
-          "hitRate": 0.34782608695652173,
-          "theoreticalBaseline": 0.2502218278615797,
-          "edge": 0.09760425909494203,
+          "hitRate": 0.34532374100719426,
+          "theoreticalBaseline": 0.25018352664806964,
+          "edge": 0.09514021435912462,
           "recent100": 0.32,
           "recent50": 0.28,
           "recent30": 0.2,
           "maxConsecutiveMisses": 9
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 41,
-          "hitRate": 0.3333333333333333,
-          "theoreticalBaseline": 0.25053924008627876,
-          "edge": 0.08279409324705456,
+          "hitRate": 0.33064516129032256,
+          "theoreticalBaseline": 0.2504937458854513,
+          "edge": 0.08015141540487125,
           "recent100": 0.32,
           "recent50": 0.28,
           "recent30": 0.2,
@@ -540,11 +540,11 @@
         }
       },
       "4": {
-        "tested": 276,
+        "tested": 277,
         "hits": 117,
-        "hitRate": 0.42391304347826086,
-        "theoreticalBaseline": 0.33281573498964756,
-        "edge": 0.0910973084886133,
+        "hitRate": 0.4223826714801444,
+        "theoreticalBaseline": 0.33279304501583984,
+        "edge": 0.08958962646430457,
         "recent100": 0.46,
         "recent50": 0.4,
         "recent30": 0.3333333333333333,
@@ -561,22 +561,22 @@
           "maxConsecutiveMisses": 7
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 65,
-          "hitRate": 0.47101449275362317,
-          "theoreticalBaseline": 0.33466430050280915,
-          "edge": 0.13635019225081402,
+          "hitRate": 0.4676258992805755,
+          "theoreticalBaseline": 0.33460578475994646,
+          "edge": 0.13302011452062906,
           "recent100": 0.46,
           "recent50": 0.4,
           "recent30": 0.3333333333333333,
           "maxConsecutiveMisses": 5
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 57,
-          "hitRate": 0.4634146341463415,
-          "theoreticalBaseline": 0.3353243736518993,
-          "edge": 0.12809026049444217,
+          "hitRate": 0.4596774193548387,
+          "theoreticalBaseline": 0.3352534562211977,
+          "edge": 0.12442396313364101,
           "recent100": 0.46,
           "recent50": 0.4,
           "recent30": 0.3333333333333333,
@@ -584,11 +584,11 @@
         }
       },
       "5": {
-        "tested": 276,
+        "tested": 277,
         "hits": 129,
-        "hitRate": 0.4673913043478261,
-        "theoreticalBaseline": 0.41696243714877435,
-        "edge": 0.05042886719905176,
+        "hitRate": 0.4657039711191336,
+        "theoreticalBaseline": 0.41693067118544347,
+        "edge": 0.04877329993369012,
         "recent100": 0.5,
         "recent50": 0.44,
         "recent30": 0.36666666666666664,
@@ -605,22 +605,22 @@
           "maxConsecutiveMisses": 6
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 69,
-          "hitRate": 0.5,
-          "theoreticalBaseline": 0.41910677314404027,
-          "edge": 0.08089322685595973,
+          "hitRate": 0.49640287769784175,
+          "theoreticalBaseline": 0.41902804287182505,
+          "edge": 0.0773748348260167,
           "recent100": 0.5,
           "recent50": 0.44,
           "recent30": 0.36666666666666664,
           "maxConsecutiveMisses": 5
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 61,
-          "hitRate": 0.4959349593495935,
-          "theoreticalBaseline": 0.4196117471378796,
-          "edge": 0.0763232122117139,
+          "hitRate": 0.49193548387096775,
+          "theoreticalBaseline": 0.41951942067149445,
+          "edge": 0.0724160631994733,
           "recent100": 0.5,
           "recent50": 0.44,
           "recent30": 0.36666666666666664,
@@ -628,11 +628,11 @@
         }
       },
       "6": {
-        "tested": 276,
+        "tested": 277,
         "hits": 156,
-        "hitRate": 0.5652173913043478,
-        "theoreticalBaseline": 0.5001478852410527,
-        "edge": 0.06506950606329509,
+        "hitRate": 0.5631768953068592,
+        "theoreticalBaseline": 0.500110513519487,
+        "edge": 0.06306638178737223,
         "recent100": 0.54,
         "recent50": 0.5,
         "recent30": 0.43333333333333335,
@@ -649,22 +649,22 @@
           "maxConsecutiveMisses": 6
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 75,
-          "hitRate": 0.5434782608695652,
-          "theoreticalBaseline": 0.5022182786157939,
-          "edge": 0.041259982253771255,
+          "hitRate": 0.539568345323741,
+          "theoreticalBaseline": 0.5021289091176037,
+          "edge": 0.03743943620613732,
           "recent100": 0.54,
           "recent50": 0.5,
           "recent30": 0.43333333333333335,
           "maxConsecutiveMisses": 5
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 66,
-          "hitRate": 0.5365853658536586,
-          "theoreticalBaseline": 0.5029036004645759,
-          "edge": 0.03368176538908263,
+          "hitRate": 0.532258064516129,
+          "theoreticalBaseline": 0.5027978933508886,
+          "edge": 0.029460171165240356,
           "recent100": 0.54,
           "recent50": 0.5,
           "recent30": 0.43333333333333335,
@@ -674,14 +674,14 @@
     },
     "transition": {
       "2": {
-        "tested": 276,
+        "tested": 277,
         "hits": 41,
-        "hitRate": 0.14855072463768115,
-        "theoreticalBaseline": 0.16696243714877188,
-        "edge": -0.018411712511090722,
-        "recent100": 0.16,
+        "hitRate": 0.148014440433213,
+        "theoreticalBaseline": 0.16694909010535552,
+        "edge": -0.018934649672142534,
+        "recent100": 0.15,
         "recent50": 0.16,
-        "recent30": 0.13333333333333333,
+        "recent30": 0.1,
         "maxConsecutiveMisses": 24,
         "firstHalf": {
           "tested": 138,
@@ -695,37 +695,37 @@
           "maxConsecutiveMisses": 24
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 22,
-          "hitRate": 0.15942028985507245,
-          "theoreticalBaseline": 0.16637089618456044,
-          "edge": -0.0069506063294879905,
-          "recent100": 0.16,
+          "hitRate": 0.15827338129496402,
+          "theoreticalBaseline": 0.16634855381001287,
+          "edge": -0.008075172515048856,
+          "recent100": 0.15,
           "recent50": 0.16,
-          "recent30": 0.13333333333333333,
+          "recent30": 0.1,
           "maxConsecutiveMisses": 18
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 21,
-          "hitRate": 0.17073170731707318,
-          "theoreticalBaseline": 0.16625186660029845,
-          "edge": 0.004479840716774736,
-          "recent100": 0.16,
+          "hitRate": 0.1693548387096774,
+          "theoreticalBaseline": 0.16622778143515451,
+          "edge": 0.003127057274522893,
+          "recent100": 0.15,
           "recent50": 0.16,
-          "recent30": 0.13333333333333333,
+          "recent30": 0.1,
           "maxConsecutiveMisses": 18
         }
       },
       "3": {
-        "tested": 276,
+        "tested": 277,
         "hits": 64,
-        "hitRate": 0.2318840579710145,
-        "theoreticalBaseline": 0.2511830819284235,
-        "edge": -0.019299023957408984,
-        "recent100": 0.23,
+        "hitRate": 0.23104693140794225,
+        "theoreticalBaseline": 0.25123406763427386,
+        "edge": -0.020187136226331615,
+        "recent100": 0.22,
         "recent50": 0.2,
-        "recent30": 0.16666666666666666,
+        "recent30": 0.13333333333333333,
         "maxConsecutiveMisses": 12,
         "firstHalf": {
           "tested": 138,
@@ -739,37 +739,37 @@
           "maxConsecutiveMisses": 12
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 33,
-          "hitRate": 0.2391304347826087,
-          "theoreticalBaseline": 0.25140490979000324,
-          "edge": -0.012274475007394536,
-          "recent100": 0.23,
+          "hitRate": 0.23741007194244604,
+          "theoreticalBaseline": 0.2515049185141685,
+          "edge": -0.014094846571722469,
+          "recent100": 0.22,
           "recent50": 0.2,
-          "recent30": 0.16666666666666666,
+          "recent30": 0.13333333333333333,
           "maxConsecutiveMisses": 12
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 30,
-          "hitRate": 0.24390243902439024,
-          "theoreticalBaseline": 0.25136884021901473,
-          "edge": -0.007466401194624495,
-          "recent100": 0.23,
+          "hitRate": 0.24193548387096775,
+          "theoreticalBaseline": 0.25148123765635316,
+          "edge": -0.009545753785385414,
+          "recent100": 0.22,
           "recent50": 0.2,
-          "recent30": 0.16666666666666666,
+          "recent30": 0.13333333333333333,
           "maxConsecutiveMisses": 12
         }
       },
       "4": {
-        "tested": 276,
+        "tested": 277,
         "hits": 87,
-        "hitRate": 0.31521739130434784,
-        "theoreticalBaseline": 0.33370304643596505,
-        "edge": -0.018485655131617207,
-        "recent100": 0.31,
+        "hitRate": 0.3140794223826715,
+        "theoreticalBaseline": 0.3337508288513955,
+        "edge": -0.019671406468724006,
+        "recent100": 0.3,
         "recent50": 0.32,
-        "recent30": 0.3,
+        "recent30": 0.26666666666666666,
         "maxConsecutiveMisses": 12,
         "firstHalf": {
           "tested": 138,
@@ -783,37 +783,37 @@
           "maxConsecutiveMisses": 7
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 43,
-          "hitRate": 0.3115942028985507,
-          "theoreticalBaseline": 0.33436853002070316,
-          "edge": -0.022774327122152438,
-          "recent100": 0.31,
+          "hitRate": 0.30935251798561153,
+          "theoreticalBaseline": 0.33445896344149095,
+          "edge": -0.025106445455879423,
+          "recent100": 0.3,
           "recent50": 0.32,
-          "recent30": 0.3,
+          "recent30": 0.26666666666666666,
           "maxConsecutiveMisses": 12
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 39,
-          "hitRate": 0.3170731707317073,
-          "theoreticalBaseline": 0.33416293346606873,
-          "edge": -0.017089762734361413,
-          "recent100": 0.31,
+          "hitRate": 0.31451612903225806,
+          "theoreticalBaseline": 0.33426596445029566,
+          "edge": -0.019749835418037598,
+          "recent100": 0.3,
           "recent50": 0.32,
-          "recent30": 0.3,
+          "recent30": 0.26666666666666666,
           "maxConsecutiveMisses": 12
         }
       },
       "5": {
-        "tested": 276,
+        "tested": 277,
         "hits": 113,
-        "hitRate": 0.40942028985507245,
-        "theoreticalBaseline": 0.4171842650103539,
-        "edge": -0.007763975155281433,
-        "recent100": 0.41,
+        "hitRate": 0.40794223826714804,
+        "theoreticalBaseline": 0.4172253739040762,
+        "edge": -0.009283135636928175,
+        "recent100": 0.4,
         "recent50": 0.4,
-        "recent30": 0.4,
+        "recent30": 0.36666666666666664,
         "maxConsecutiveMisses": 8,
         "firstHalf": {
           "tested": 138,
@@ -827,37 +827,37 @@
           "maxConsecutiveMisses": 7
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 56,
-          "hitRate": 0.4057971014492754,
-          "theoreticalBaseline": 0.41851523217982844,
-          "edge": -0.012718130730553057,
-          "recent100": 0.41,
+          "hitRate": 0.4028776978417266,
+          "theoreticalBaseline": 0.4185875789164587,
+          "edge": -0.01570988107473209,
+          "recent100": 0.4,
           "recent50": 0.4,
-          "recent30": 0.4,
+          "recent30": 0.36666666666666664,
           "maxConsecutiveMisses": 8
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 50,
-          "hitRate": 0.4065040650406504,
-          "theoreticalBaseline": 0.4181184668989546,
-          "edge": -0.011614401858304202,
-          "recent100": 0.41,
+          "hitRate": 0.4032258064516129,
+          "theoreticalBaseline": 0.41820276497695846,
+          "edge": -0.014976958525345585,
+          "recent100": 0.4,
           "recent50": 0.4,
-          "recent30": 0.4,
+          "recent30": 0.36666666666666664,
           "maxConsecutiveMisses": 8
         }
       },
       "6": {
-        "tested": 276,
+        "tested": 277,
         "hits": 136,
-        "hitRate": 0.4927536231884058,
-        "theoreticalBaseline": 0.5000739426205263,
-        "edge": -0.00732031943212047,
-        "recent100": 0.47,
+        "hitRate": 0.49097472924187724,
+        "theoreticalBaseline": 0.500110513519487,
+        "edge": -0.009135784277609749,
+        "recent100": 0.46,
         "recent50": 0.42,
-        "recent30": 0.43333333333333335,
+        "recent30": 0.4,
         "maxConsecutiveMisses": 7,
         "firstHalf": {
           "tested": 138,
@@ -871,36 +871,36 @@
           "maxConsecutiveMisses": 7
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 68,
-          "hitRate": 0.4927536231884058,
-          "theoreticalBaseline": 0.5022182786157939,
-          "edge": -0.009464655427388113,
-          "recent100": 0.47,
+          "hitRate": 0.4892086330935252,
+          "theoreticalBaseline": 0.5022757304360591,
+          "edge": -0.013067097342533918,
+          "recent100": 0.46,
           "recent50": 0.42,
-          "recent30": 0.43333333333333335,
+          "recent30": 0.4,
           "maxConsecutiveMisses": 7
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 59,
-          "hitRate": 0.4796747967479675,
-          "theoreticalBaseline": 0.5020740003318399,
-          "edge": -0.02239920358387243,
-          "recent100": 0.47,
+          "hitRate": 0.47580645161290325,
+          "theoreticalBaseline": 0.5021395655036206,
+          "edge": -0.026333113890717352,
+          "recent100": 0.46,
           "recent50": 0.42,
-          "recent30": 0.43333333333333335,
+          "recent30": 0.4,
           "maxConsecutiveMisses": 7
         }
       }
     },
     "balanced": {
       "2": {
-        "tested": 276,
+        "tested": 277,
         "hits": 56,
-        "hitRate": 0.2028985507246377,
-        "theoreticalBaseline": 0.16503992901508352,
-        "edge": 0.037858621709554174,
+        "hitRate": 0.20216606498194944,
+        "theoreticalBaseline": 0.16503352243424368,
+        "edge": 0.03713254254770576,
         "recent100": 0.23,
         "recent50": 0.26,
         "recent30": 0.2,
@@ -917,22 +917,22 @@
           "maxConsecutiveMisses": 13
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 32,
-          "hitRate": 0.2318840579710145,
-          "theoreticalBaseline": 0.16563146997929581,
-          "edge": 0.06625258799171868,
+          "hitRate": 0.2302158273381295,
+          "theoreticalBaseline": 0.16561444721773574,
+          "edge": 0.06460138012039376,
           "recent100": 0.23,
           "recent50": 0.26,
           "recent30": 0.2,
           "maxConsecutiveMisses": 11
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 30,
-          "hitRate": 0.24390243902439024,
-          "theoreticalBaseline": 0.16592002654720417,
-          "edge": 0.07798241247718607,
+          "hitRate": 0.24193548387096775,
+          "theoreticalBaseline": 0.16589861751152063,
+          "edge": 0.07603686635944712,
           "recent100": 0.23,
           "recent50": 0.26,
           "recent30": 0.2,
@@ -940,11 +940,11 @@
         }
       },
       "3": {
-        "tested": 276,
+        "tested": 277,
         "hits": 88,
-        "hitRate": 0.3188405797101449,
-        "theoreticalBaseline": 0.24837326234841783,
-        "edge": 0.07046731736172707,
+        "hitRate": 0.3176895306859206,
+        "theoreticalBaseline": 0.2483607161276065,
+        "edge": 0.0693288145583141,
         "recent100": 0.31,
         "recent50": 0.32,
         "recent30": 0.3,
@@ -961,22 +961,22 @@
           "maxConsecutiveMisses": 12
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 45,
-          "hitRate": 0.32608695652173914,
-          "theoreticalBaseline": 0.249778172138421,
-          "edge": 0.07630878438331815,
+          "hitRate": 0.3237410071942446,
+          "theoreticalBaseline": 0.2497430626927034,
+          "edge": 0.07399794450154118,
           "recent100": 0.31,
           "recent50": 0.32,
           "recent30": 0.3,
           "maxConsecutiveMisses": 9
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 43,
-          "hitRate": 0.34959349593495936,
-          "theoreticalBaseline": 0.2503733200597316,
-          "edge": 0.09922017587522775,
+          "hitRate": 0.3467741935483871,
+          "theoreticalBaseline": 0.2503291639236344,
+          "edge": 0.09644502962475271,
           "recent100": 0.31,
           "recent50": 0.32,
           "recent30": 0.3,
@@ -984,11 +984,11 @@
         }
       },
       "4": {
-        "tested": 276,
+        "tested": 277,
         "hits": 113,
-        "hitRate": 0.40942028985507245,
-        "theoreticalBaseline": 0.33133688257911786,
-        "edge": 0.07808340727595459,
+        "hitRate": 0.40794223826714804,
+        "theoreticalBaseline": 0.3313195314226766,
+        "edge": 0.07662270684447142,
         "recent100": 0.39,
         "recent50": 0.44,
         "recent30": 0.43333333333333335,
@@ -1005,22 +1005,22 @@
           "maxConsecutiveMisses": 7
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 58,
-          "hitRate": 0.42028985507246375,
-          "theoreticalBaseline": 0.33333333333333254,
-          "edge": 0.08695652173913121,
+          "hitRate": 0.4172661870503597,
+          "theoreticalBaseline": 0.33328439289384737,
+          "edge": 0.08398179415651236,
           "recent100": 0.39,
           "recent50": 0.44,
           "recent30": 0.43333333333333335,
           "maxConsecutiveMisses": 9
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 53,
-          "hitRate": 0.43089430894308944,
-          "theoreticalBaseline": 0.33416293346606885,
-          "edge": 0.0967313754770206,
+          "hitRate": 0.4274193548387097,
+          "theoreticalBaseline": 0.3341013824884787,
+          "edge": 0.09331797235023098,
           "recent100": 0.39,
           "recent50": 0.44,
           "recent30": 0.43333333333333335,
@@ -1028,11 +1028,11 @@
         }
       },
       "5": {
-        "tested": 276,
+        "tested": 277,
         "hits": 130,
-        "hitRate": 0.47101449275362317,
-        "theoreticalBaseline": 0.41415261756876853,
-        "edge": 0.05686187518485464,
+        "hitRate": 0.4693140794223827,
+        "theoreticalBaseline": 0.4141309953584341,
+        "edge": 0.05518308406394856,
         "recent100": 0.45,
         "recent50": 0.52,
         "recent30": 0.5333333333333333,
@@ -1049,22 +1049,22 @@
           "maxConsecutiveMisses": 6
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 65,
-          "hitRate": 0.47101449275362317,
-          "theoreticalBaseline": 0.4161490683229811,
-          "edge": 0.054865424430642074,
+          "hitRate": 0.4676258992805755,
+          "theoreticalBaseline": 0.416091616502716,
+          "edge": 0.05153428277785954,
           "recent100": 0.45,
           "recent50": 0.52,
           "recent30": 0.5333333333333333,
           "maxConsecutiveMisses": 9
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 59,
-          "hitRate": 0.4796747967479675,
-          "theoreticalBaseline": 0.41712294673967126,
-          "edge": 0.06255185000829622,
+          "hitRate": 0.47580645161290325,
+          "theoreticalBaseline": 0.41705069124423944,
+          "edge": 0.05875576036866381,
           "recent100": 0.45,
           "recent50": 0.52,
           "recent30": 0.5333333333333333,
@@ -1072,12 +1072,12 @@
         }
       },
       "6": {
-        "tested": 276,
+        "tested": 277,
         "hits": 154,
-        "hitRate": 0.5579710144927537,
-        "theoreticalBaseline": 0.4977077787636795,
-        "edge": 0.06026323572907416,
-        "recent100": 0.53,
+        "hitRate": 0.555956678700361,
+        "theoreticalBaseline": 0.4977528917704267,
+        "edge": 0.05820378692993433,
+        "recent100": 0.52,
         "recent50": 0.52,
         "recent30": 0.5333333333333333,
         "maxConsecutiveMisses": 4,
@@ -1093,23 +1093,23 @@
           "maxConsecutiveMisses": 4
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 76,
-          "hitRate": 0.5507246376811594,
-          "theoreticalBaseline": 0.4997042295178943,
-          "edge": 0.05102040816326514,
-          "recent100": 0.53,
+          "hitRate": 0.5467625899280576,
+          "theoreticalBaseline": 0.499779768022317,
+          "edge": 0.0469828219057406,
+          "recent100": 0.52,
           "recent50": 0.52,
           "recent30": 0.5333333333333333,
           "maxConsecutiveMisses": 4
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 70,
-          "hitRate": 0.5691056910569106,
-          "theoreticalBaseline": 0.5009125601460099,
-          "edge": 0.06819313091090062,
-          "recent100": 0.53,
+          "hitRate": 0.5645161290322581,
+          "theoreticalBaseline": 0.5009874917709022,
+          "edge": 0.06352863726135594,
+          "recent100": 0.52,
           "recent50": 0.52,
           "recent30": 0.5333333333333333,
           "maxConsecutiveMisses": 4
@@ -1118,11 +1118,11 @@
     },
     "rebound": {
       "2": {
-        "tested": 276,
+        "tested": 277,
         "hits": 58,
-        "hitRate": 0.21014492753623187,
-        "theoreticalBaseline": 0.16511387163561,
-        "edge": 0.04503105590062187,
+        "hitRate": 0.20938628158844766,
+        "theoreticalBaseline": 0.16510719811390184,
+        "edge": 0.044279083474545816,
         "recent100": 0.23,
         "recent50": 0.24,
         "recent30": 0.16666666666666666,
@@ -1139,22 +1139,22 @@
           "maxConsecutiveMisses": 12
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 32,
-          "hitRate": 0.2318840579710145,
-          "theoreticalBaseline": 0.1659272404614017,
-          "edge": 0.0659568175096128,
+          "hitRate": 0.2302158273381295,
+          "theoreticalBaseline": 0.16590808985464664,
+          "edge": 0.06430773748348287,
           "recent100": 0.23,
           "recent50": 0.24,
           "recent30": 0.16666666666666666,
           "maxConsecutiveMisses": 11
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 30,
-          "hitRate": 0.24390243902439024,
-          "theoreticalBaseline": 0.16625186660029856,
-          "edge": 0.07765057242409168,
+          "hitRate": 0.24193548387096775,
+          "theoreticalBaseline": 0.1662277814351546,
+          "edge": 0.07570770243581315,
           "recent100": 0.23,
           "recent50": 0.24,
           "recent30": 0.16666666666666666,
@@ -1162,11 +1162,11 @@
         }
       },
       "3": {
-        "tested": 276,
+        "tested": 277,
         "hits": 83,
-        "hitRate": 0.3007246376811594,
-        "theoreticalBaseline": 0.24829931972789138,
-        "edge": 0.05242531795326805,
+        "hitRate": 0.2996389891696751,
+        "theoreticalBaseline": 0.24828704044794836,
+        "edge": 0.051351948721726715,
         "recent100": 0.31,
         "recent50": 0.34,
         "recent30": 0.26666666666666666,
@@ -1183,22 +1183,22 @@
           "maxConsecutiveMisses": 12
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 44,
-          "hitRate": 0.3188405797101449,
-          "theoreticalBaseline": 0.24948240165631508,
-          "edge": 0.06935817805382982,
+          "hitRate": 0.31654676258992803,
+          "theoreticalBaseline": 0.2494494200557925,
+          "edge": 0.06709734253413555,
           "recent100": 0.31,
           "recent50": 0.34,
           "recent30": 0.26666666666666666,
           "maxConsecutiveMisses": 9
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 41,
-          "hitRate": 0.3333333333333333,
-          "theoreticalBaseline": 0.25004148000663723,
-          "edge": 0.08329185332669609,
+          "hitRate": 0.33064516129032256,
+          "theoreticalBaseline": 0.25000000000000044,
+          "edge": 0.08064516129032212,
           "recent100": 0.31,
           "recent50": 0.34,
           "recent30": 0.26666666666666666,
@@ -1206,11 +1206,11 @@
         }
       },
       "4": {
-        "tested": 276,
+        "tested": 277,
         "hits": 106,
-        "hitRate": 0.38405797101449274,
-        "theoreticalBaseline": 0.3317065956817504,
-        "edge": 0.05235137533274231,
+        "hitRate": 0.38267148014440433,
+        "theoreticalBaseline": 0.3316879098209675,
+        "edge": 0.05098357032343681,
         "recent100": 0.37,
         "recent50": 0.4,
         "recent30": 0.3333333333333333,
@@ -1227,22 +1227,22 @@
           "maxConsecutiveMisses": 9
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 54,
-          "hitRate": 0.391304347826087,
-          "theoreticalBaseline": 0.3339248742975444,
-          "edge": 0.05737947352854256,
+          "hitRate": 0.38848920863309355,
+          "theoreticalBaseline": 0.3338716781676692,
+          "edge": 0.054617530465424335,
           "recent100": 0.37,
           "recent50": 0.4,
           "recent30": 0.3333333333333333,
           "maxConsecutiveMisses": 9
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 49,
-          "hitRate": 0.3983739837398374,
-          "theoreticalBaseline": 0.33482661357225774,
-          "edge": 0.06354737016757966,
+          "hitRate": 0.3951612903225806,
+          "theoreticalBaseline": 0.33475971033574675,
+          "edge": 0.060401579986833875,
           "recent100": 0.37,
           "recent50": 0.4,
           "recent30": 0.3333333333333333,
@@ -1250,11 +1250,11 @@
         }
       },
       "5": {
-        "tested": 276,
+        "tested": 277,
         "hits": 135,
-        "hitRate": 0.4891304347826087,
-        "theoreticalBaseline": 0.41548358473824487,
-        "edge": 0.07364685004436383,
+        "hitRate": 0.48736462093862815,
+        "theoreticalBaseline": 0.4154571575922806,
+        "edge": 0.07190746334634757,
         "recent100": 0.48,
         "recent50": 0.46,
         "recent30": 0.4,
@@ -1271,22 +1271,22 @@
           "maxConsecutiveMisses": 7
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 67,
-          "hitRate": 0.4855072463768116,
-          "theoreticalBaseline": 0.4179236912156167,
-          "edge": 0.06758355516119491,
+          "hitRate": 0.48201438848920863,
+          "theoreticalBaseline": 0.41785347232418146,
+          "edge": 0.06416091616502717,
           "recent100": 0.48,
           "recent50": 0.46,
           "recent30": 0.4,
           "maxConsecutiveMisses": 7
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 60,
-          "hitRate": 0.4878048780487805,
-          "theoreticalBaseline": 0.4189480670316907,
-          "edge": 0.06885681101708979,
+          "hitRate": 0.4838709677419355,
+          "theoreticalBaseline": 0.4188610928242264,
+          "edge": 0.0650098749177091,
           "recent100": 0.48,
           "recent50": 0.46,
           "recent30": 0.4,
@@ -1294,11 +1294,11 @@
         }
       },
       "6": {
-        "tested": 276,
+        "tested": 277,
         "hits": 156,
-        "hitRate": 0.5652173913043478,
-        "theoreticalBaseline": 0.49903874593315567,
-        "edge": 0.06617864537119211,
+        "hitRate": 0.5631768953068592,
+        "theoreticalBaseline": 0.49900537832461483,
+        "edge": 0.06417151698224438,
         "recent100": 0.54,
         "recent50": 0.52,
         "recent30": 0.4666666666666667,
@@ -1315,22 +1315,22 @@
           "maxConsecutiveMisses": 4
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 78,
-          "hitRate": 0.5652173913043478,
-          "theoreticalBaseline": 0.5016267376515823,
-          "edge": 0.0635906536527655,
+          "hitRate": 0.5611510791366906,
+          "theoreticalBaseline": 0.5015416238437821,
+          "edge": 0.05960945529290851,
           "recent100": 0.54,
           "recent50": 0.52,
           "recent30": 0.4666666666666667,
           "maxConsecutiveMisses": 5
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 69,
-          "hitRate": 0.5609756097560976,
-          "theoreticalBaseline": 0.5025717604114818,
-          "edge": 0.058403849344615844,
+          "hitRate": 0.5564516129032258,
+          "theoreticalBaseline": 0.5024687294272548,
+          "edge": 0.05398288347597091,
           "recent100": 0.54,
           "recent50": 0.52,
           "recent30": 0.4666666666666667,
@@ -1340,11 +1340,11 @@
     },
     "ensemble": {
       "2": {
-        "tested": 276,
+        "tested": 277,
         "hits": 57,
-        "hitRate": 0.20652173913043478,
-        "theoreticalBaseline": 0.16503992901508352,
-        "edge": 0.041481810115351264,
+        "hitRate": 0.20577617328519857,
+        "theoreticalBaseline": 0.16503352243424368,
+        "edge": 0.04074265085095488,
         "recent100": 0.21,
         "recent50": 0.24,
         "recent30": 0.16666666666666666,
@@ -1361,22 +1361,22 @@
           "maxConsecutiveMisses": 12
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 28,
-          "hitRate": 0.2028985507246377,
-          "theoreticalBaseline": 0.16592724046140173,
-          "edge": 0.03697131026323597,
+          "hitRate": 0.2014388489208633,
+          "theoreticalBaseline": 0.16590808985464667,
+          "edge": 0.03553075906621664,
           "recent100": 0.21,
           "recent50": 0.24,
           "recent30": 0.16666666666666666,
           "maxConsecutiveMisses": 14
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 27,
-          "hitRate": 0.21951219512195122,
-          "theoreticalBaseline": 0.16625186660029856,
-          "edge": 0.05326032852165266,
+          "hitRate": 0.21774193548387097,
+          "theoreticalBaseline": 0.1662277814351546,
+          "edge": 0.05151415404871637,
           "recent100": 0.21,
           "recent50": 0.24,
           "recent30": 0.16666666666666666,
@@ -1384,11 +1384,11 @@
         }
       },
       "3": {
-        "tested": 276,
+        "tested": 277,
         "hits": 87,
-        "hitRate": 0.31521739130434784,
-        "theoreticalBaseline": 0.2484472049689443,
-        "edge": 0.06677018633540355,
+        "hitRate": 0.3140794223826715,
+        "theoreticalBaseline": 0.24843439180726462,
+        "edge": 0.06564503057540688,
         "recent100": 0.31,
         "recent50": 0.36,
         "recent30": 0.3,
@@ -1405,22 +1405,22 @@
           "maxConsecutiveMisses": 12
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 43,
-          "hitRate": 0.3115942028985507,
-          "theoreticalBaseline": 0.25007394262052685,
-          "edge": 0.061520260278023875,
+          "hitRate": 0.30935251798561153,
+          "theoreticalBaseline": 0.25003670532961425,
+          "edge": 0.05931581265599728,
           "recent100": 0.31,
           "recent50": 0.36,
           "recent30": 0.3,
           "maxConsecutiveMisses": 9
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 41,
-          "hitRate": 0.3333333333333333,
-          "theoreticalBaseline": 0.250705160112826,
-          "edge": 0.0826281732205073,
+          "hitRate": 0.33064516129032256,
+          "theoreticalBaseline": 0.2506583278472684,
+          "edge": 0.07998683344305418,
           "recent100": 0.31,
           "recent50": 0.36,
           "recent30": 0.3,
@@ -1428,11 +1428,11 @@
         }
       },
       "4": {
-        "tested": 276,
+        "tested": 277,
         "hits": 111,
-        "hitRate": 0.40217391304347827,
-        "theoreticalBaseline": 0.3312629399585914,
-        "edge": 0.07091097308488686,
+        "hitRate": 0.4007220216606498,
+        "theoreticalBaseline": 0.3312458557430185,
+        "edge": 0.06947616591763128,
         "recent100": 0.38,
         "recent50": 0.44,
         "recent30": 0.43333333333333335,
@@ -1449,22 +1449,22 @@
           "maxConsecutiveMisses": 6
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 56,
-          "hitRate": 0.4057971014492754,
-          "theoreticalBaseline": 0.33333333333333254,
-          "edge": 0.07246376811594285,
+          "hitRate": 0.4028776978417266,
+          "theoreticalBaseline": 0.33328439289384737,
+          "edge": 0.06959330494787924,
           "recent100": 0.38,
           "recent50": 0.44,
           "recent30": 0.43333333333333335,
           "maxConsecutiveMisses": 9
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 52,
-          "hitRate": 0.42276422764227645,
-          "theoreticalBaseline": 0.33416293346606885,
-          "edge": 0.0886012941762076,
+          "hitRate": 0.41935483870967744,
+          "theoreticalBaseline": 0.3341013824884787,
+          "edge": 0.08525345622119873,
           "recent100": 0.38,
           "recent50": 0.44,
           "recent30": 0.43333333333333335,
@@ -1472,11 +1472,11 @@
         }
       },
       "5": {
-        "tested": 276,
+        "tested": 277,
         "hits": 128,
-        "hitRate": 0.463768115942029,
-        "theoreticalBaseline": 0.41459627329192733,
-        "edge": 0.04917184265010166,
+        "hitRate": 0.4620938628158845,
+        "theoreticalBaseline": 0.41457304943638296,
+        "edge": 0.047520813379501536,
         "recent100": 0.44,
         "recent50": 0.48,
         "recent30": 0.4666666666666667,
@@ -1493,22 +1493,22 @@
           "maxConsecutiveMisses": 6
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 63,
-          "hitRate": 0.45652173913043476,
-          "theoreticalBaseline": 0.4167406092871929,
-          "edge": 0.039781129843241836,
+          "hitRate": 0.45323741007194246,
+          "theoreticalBaseline": 0.4166789017765377,
+          "edge": 0.036558508295404746,
           "recent100": 0.44,
           "recent50": 0.48,
           "recent30": 0.4666666666666667,
           "maxConsecutiveMisses": 9
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 58,
-          "hitRate": 0.4715447154471545,
-          "theoreticalBaseline": 0.4177866268458601,
-          "edge": 0.053758088601294385,
+          "hitRate": 0.46774193548387094,
+          "theoreticalBaseline": 0.41770901909150737,
+          "edge": 0.05003291639236357,
           "recent100": 0.44,
           "recent50": 0.48,
           "recent30": 0.4666666666666667,
@@ -1516,12 +1516,12 @@
         }
       },
       "6": {
-        "tested": 276,
+        "tested": 277,
         "hits": 151,
-        "hitRate": 0.5471014492753623,
-        "theoreticalBaseline": 0.49829931972789115,
-        "edge": 0.04880212954747115,
-        "recent100": 0.52,
+        "hitRate": 0.5451263537906137,
+        "theoreticalBaseline": 0.4983422972076917,
+        "edge": 0.04678405658292201,
+        "recent100": 0.51,
         "recent50": 0.52,
         "recent30": 0.5333333333333333,
         "maxConsecutiveMisses": 7,
@@ -1537,23 +1537,23 @@
           "maxConsecutiveMisses": 4
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 75,
-          "hitRate": 0.5434782608695652,
-          "theoreticalBaseline": 0.5004436557231589,
-          "edge": 0.043034605146406335,
-          "recent100": 0.52,
+          "hitRate": 0.539568345323741,
+          "theoreticalBaseline": 0.5005138746145941,
+          "edge": 0.039054470709146916,
+          "recent100": 0.51,
           "recent50": 0.52,
           "recent30": 0.5333333333333333,
           "maxConsecutiveMisses": 7
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 69,
-          "hitRate": 0.5609756097560976,
-          "theoreticalBaseline": 0.5017421602787459,
-          "edge": 0.05923344947735176,
-          "recent100": 0.52,
+          "hitRate": 0.5564516129032258,
+          "theoreticalBaseline": 0.501810401579987,
+          "edge": 0.054641211323238736,
+          "recent100": 0.51,
           "recent50": 0.52,
           "recent30": 0.5333333333333333,
           "maxConsecutiveMisses": 7
@@ -1562,11 +1562,11 @@
     },
     "adaptive": {
       "2": {
-        "tested": 276,
+        "tested": 277,
         "hits": 57,
-        "hitRate": 0.20652173913043478,
-        "theoreticalBaseline": 0.16540964211771592,
-        "edge": 0.04111209701271887,
+        "hitRate": 0.20577617328519857,
+        "theoreticalBaseline": 0.16540190083253442,
+        "edge": 0.040374272452664145,
         "recent100": 0.21,
         "recent50": 0.22,
         "recent30": 0.13333333333333333,
@@ -1583,22 +1583,22 @@
           "maxConsecutiveMisses": 12
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 28,
-          "hitRate": 0.2028985507246377,
-          "theoreticalBaseline": 0.16592724046140173,
-          "edge": 0.03697131026323597,
+          "hitRate": 0.2014388489208633,
+          "theoreticalBaseline": 0.16590808985464667,
+          "edge": 0.03553075906621664,
           "recent100": 0.21,
           "recent50": 0.22,
           "recent30": 0.13333333333333333,
           "maxConsecutiveMisses": 13
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 27,
-          "hitRate": 0.21951219512195122,
-          "theoreticalBaseline": 0.16625186660029856,
-          "edge": 0.05326032852165266,
+          "hitRate": 0.21774193548387097,
+          "theoreticalBaseline": 0.1662277814351546,
+          "edge": 0.05151415404871637,
           "recent100": 0.21,
           "recent50": 0.22,
           "recent30": 0.13333333333333333,
@@ -1606,11 +1606,11 @@
         }
       },
       "3": {
-        "tested": 276,
+        "tested": 277,
         "hits": 83,
-        "hitRate": 0.3007246376811594,
-        "theoreticalBaseline": 0.2481514344868385,
-        "edge": 0.05257320319432093,
+        "hitRate": 0.2996389891696751,
+        "theoreticalBaseline": 0.2481396890886321,
+        "edge": 0.051499300081042976,
         "recent100": 0.3,
         "recent50": 0.32,
         "recent30": 0.3,
@@ -1627,22 +1627,22 @@
           "maxConsecutiveMisses": 12
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 42,
-          "hitRate": 0.30434782608695654,
-          "theoreticalBaseline": 0.24948240165631508,
-          "edge": 0.05486542443064146,
+          "hitRate": 0.302158273381295,
+          "theoreticalBaseline": 0.2494494200557925,
+          "edge": 0.052708853325502486,
           "recent100": 0.3,
           "recent50": 0.32,
           "recent30": 0.3,
           "maxConsecutiveMisses": 9
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 40,
-          "hitRate": 0.3252032520325203,
-          "theoreticalBaseline": 0.25004148000663723,
-          "edge": 0.07516177202588309,
+          "hitRate": 0.3225806451612903,
+          "theoreticalBaseline": 0.25000000000000044,
+          "edge": 0.07258064516128987,
           "recent100": 0.3,
           "recent50": 0.32,
           "recent30": 0.3,
@@ -1650,11 +1650,11 @@
         }
       },
       "4": {
-        "tested": 276,
+        "tested": 277,
         "hits": 108,
-        "hitRate": 0.391304347826087,
-        "theoreticalBaseline": 0.33118899733806484,
-        "edge": 0.060115350488022135,
+        "hitRate": 0.3898916967509025,
+        "theoreticalBaseline": 0.3311721800633603,
+        "edge": 0.05871951668754222,
         "recent100": 0.39,
         "recent50": 0.44,
         "recent30": 0.4,
@@ -1671,22 +1671,22 @@
           "maxConsecutiveMisses": 7
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 55,
-          "hitRate": 0.39855072463768115,
-          "theoreticalBaseline": 0.3330375628512267,
-          "edge": 0.06551316178645444,
+          "hitRate": 0.39568345323741005,
+          "theoreticalBaseline": 0.33299075025693653,
+          "edge": 0.06269270298047352,
           "recent100": 0.39,
           "recent50": 0.44,
           "recent30": 0.4,
           "maxConsecutiveMisses": 9
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 51,
-          "hitRate": 0.4146341463414634,
-          "theoreticalBaseline": 0.33383109341297446,
-          "edge": 0.08080305292848894,
+          "hitRate": 0.4112903225806452,
+          "theoreticalBaseline": 0.33377221856484474,
+          "edge": 0.07751810401580045,
           "recent100": 0.39,
           "recent50": 0.44,
           "recent30": 0.4,
@@ -1694,11 +1694,11 @@
         }
       },
       "5": {
-        "tested": 276,
+        "tested": 277,
         "hits": 129,
-        "hitRate": 0.4673913043478261,
-        "theoreticalBaseline": 0.41489204377403316,
-        "edge": 0.05249926057379295,
+        "hitRate": 0.4657039711191336,
+        "theoreticalBaseline": 0.4148677521550154,
+        "edge": 0.05083621896411816,
         "recent100": 0.46,
         "recent50": 0.5,
         "recent30": 0.4666666666666667,
@@ -1715,22 +1715,22 @@
           "maxConsecutiveMisses": 6
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 66,
-          "hitRate": 0.4782608695652174,
-          "theoreticalBaseline": 0.4173321502514048,
-          "edge": 0.06092871931381261,
+          "hitRate": 0.4748201438848921,
+          "theoreticalBaseline": 0.4172661870503596,
+          "edge": 0.05755395683453246,
           "recent100": 0.46,
           "recent50": 0.5,
           "recent30": 0.4666666666666667,
           "maxConsecutiveMisses": 9
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 60,
-          "hitRate": 0.4878048780487805,
-          "theoreticalBaseline": 0.418450306952049,
-          "edge": 0.06935457109673149,
+          "hitRate": 0.4838709677419355,
+          "theoreticalBaseline": 0.41836734693877536,
+          "edge": 0.06550362080316013,
           "recent100": 0.46,
           "recent50": 0.5,
           "recent30": 0.4666666666666667,
@@ -1738,12 +1738,12 @@
         }
       },
       "6": {
-        "tested": 276,
+        "tested": 277,
         "hits": 152,
-        "hitRate": 0.5507246376811594,
-        "theoreticalBaseline": 0.49792960662525887,
-        "edge": 0.052795031055900554,
-        "recent100": 0.53,
+        "hitRate": 0.5487364620938628,
+        "theoreticalBaseline": 0.49797391880940106,
+        "edge": 0.05076254328446178,
+        "recent100": 0.52,
         "recent50": 0.52,
         "recent30": 0.5,
         "maxConsecutiveMisses": 5,
@@ -1759,23 +1759,23 @@
           "maxConsecutiveMisses": 5
         },
         "secondHalf": {
-          "tested": 138,
+          "tested": 139,
           "hits": 76,
-          "hitRate": 0.5507246376811594,
-          "theoreticalBaseline": 0.5005915409642118,
-          "edge": 0.050133096716947656,
-          "recent100": 0.53,
+          "hitRate": 0.5467625899280576,
+          "theoreticalBaseline": 0.5006606959330494,
+          "edge": 0.04610189399500819,
+          "recent100": 0.52,
           "recent50": 0.52,
           "recent30": 0.5,
           "maxConsecutiveMisses": 4
         },
         "holdout231plus": {
-          "tested": 123,
+          "tested": 124,
           "hits": 70,
-          "hitRate": 0.5691056910569106,
-          "theoreticalBaseline": 0.5019080803052931,
-          "edge": 0.06719761075161745,
-          "recent100": 0.53,
+          "hitRate": 0.5645161290322581,
+          "theoreticalBaseline": 0.501974983541804,
+          "edge": 0.06254114549045409,
+          "recent100": 0.52,
           "recent50": 0.52,
           "recent30": 0.5,
           "maxConsecutiveMisses": 4
@@ -1784,9 +1784,9 @@
     }
   },
   "current": {
-    "targetExpect": "2026354",
-    "targetPeriod": 354,
-    "dataThrough": "2026353",
+    "targetExpect": "2026355",
+    "targetPeriod": 355,
+    "dataThrough": "2026354",
     "models": {
       "omission": {
         "2": [
@@ -1822,166 +1822,6 @@
       },
       "cold": {
         "2": [
-          "猪",
-          "鼠"
-        ],
-        "3": [
-          "猪",
-          "鼠",
-          "龙"
-        ],
-        "4": [
-          "猪",
-          "鼠",
-          "龙",
-          "虎"
-        ],
-        "5": [
-          "猪",
-          "鼠",
-          "龙",
-          "虎",
-          "猴"
-        ],
-        "6": [
-          "猪",
-          "鼠",
-          "龙",
-          "虎",
-          "猴",
-          "狗"
-        ]
-      },
-      "hazard": {
-        "2": [
-          "猪",
-          "蛇"
-        ],
-        "3": [
-          "猪",
-          "蛇",
-          "鼠"
-        ],
-        "4": [
-          "猪",
-          "蛇",
-          "鼠",
-          "虎"
-        ],
-        "5": [
-          "猪",
-          "蛇",
-          "鼠",
-          "虎",
-          "狗"
-        ],
-        "6": [
-          "猪",
-          "蛇",
-          "鼠",
-          "虎",
-          "狗",
-          "牛"
-        ]
-      },
-      "transition": {
-        "2": [
-          "虎",
-          "蛇"
-        ],
-        "3": [
-          "虎",
-          "蛇",
-          "马"
-        ],
-        "4": [
-          "虎",
-          "蛇",
-          "马",
-          "鼠"
-        ],
-        "5": [
-          "虎",
-          "蛇",
-          "马",
-          "鼠",
-          "兔"
-        ],
-        "6": [
-          "虎",
-          "蛇",
-          "马",
-          "鼠",
-          "兔",
-          "龙"
-        ]
-      },
-      "balanced": {
-        "2": [
-          "猪",
-          "鼠"
-        ],
-        "3": [
-          "猪",
-          "鼠",
-          "龙"
-        ],
-        "4": [
-          "猪",
-          "鼠",
-          "龙",
-          "虎"
-        ],
-        "5": [
-          "猪",
-          "鼠",
-          "龙",
-          "虎",
-          "蛇"
-        ],
-        "6": [
-          "猪",
-          "鼠",
-          "龙",
-          "虎",
-          "蛇",
-          "马"
-        ]
-      },
-      "rebound": {
-        "2": [
-          "猪",
-          "鼠"
-        ],
-        "3": [
-          "猪",
-          "鼠",
-          "蛇"
-        ],
-        "4": [
-          "猪",
-          "鼠",
-          "蛇",
-          "龙"
-        ],
-        "5": [
-          "猪",
-          "鼠",
-          "蛇",
-          "龙",
-          "虎"
-        ],
-        "6": [
-          "猪",
-          "鼠",
-          "蛇",
-          "龙",
-          "虎",
-          "狗"
-        ]
-      },
-      "ensemble": {
-        "2": [
           "鼠",
           "猪"
         ],
@@ -2001,15 +1841,175 @@
           "猪",
           "龙",
           "虎",
-          "蛇"
+          "猴"
         ],
         "6": [
           "鼠",
           "猪",
           "龙",
           "虎",
-          "蛇",
+          "猴",
+          "狗"
+        ]
+      },
+      "hazard": {
+        "2": [
+          "猪",
+          "鸡"
+        ],
+        "3": [
+          "猪",
+          "鸡",
           "马"
+        ],
+        "4": [
+          "猪",
+          "鸡",
+          "马",
+          "鼠"
+        ],
+        "5": [
+          "猪",
+          "鸡",
+          "马",
+          "鼠",
+          "龙"
+        ],
+        "6": [
+          "猪",
+          "鸡",
+          "马",
+          "鼠",
+          "龙",
+          "猴"
+        ]
+      },
+      "transition": {
+        "2": [
+          "虎",
+          "马"
+        ],
+        "3": [
+          "虎",
+          "马",
+          "龙"
+        ],
+        "4": [
+          "虎",
+          "马",
+          "龙",
+          "蛇"
+        ],
+        "5": [
+          "虎",
+          "马",
+          "龙",
+          "蛇",
+          "兔"
+        ],
+        "6": [
+          "虎",
+          "马",
+          "龙",
+          "蛇",
+          "兔",
+          "猴"
+        ]
+      },
+      "balanced": {
+        "2": [
+          "猪",
+          "鼠"
+        ],
+        "3": [
+          "猪",
+          "鼠",
+          "龙"
+        ],
+        "4": [
+          "猪",
+          "鼠",
+          "龙",
+          "马"
+        ],
+        "5": [
+          "猪",
+          "鼠",
+          "龙",
+          "马",
+          "鸡"
+        ],
+        "6": [
+          "猪",
+          "鼠",
+          "龙",
+          "马",
+          "鸡",
+          "猴"
+        ]
+      },
+      "rebound": {
+        "2": [
+          "猪",
+          "鼠"
+        ],
+        "3": [
+          "猪",
+          "鼠",
+          "鸡"
+        ],
+        "4": [
+          "猪",
+          "鼠",
+          "鸡",
+          "马"
+        ],
+        "5": [
+          "猪",
+          "鼠",
+          "鸡",
+          "马",
+          "龙"
+        ],
+        "6": [
+          "猪",
+          "鼠",
+          "鸡",
+          "马",
+          "龙",
+          "猴"
+        ]
+      },
+      "ensemble": {
+        "2": [
+          "猪",
+          "龙"
+        ],
+        "3": [
+          "猪",
+          "龙",
+          "鼠"
+        ],
+        "4": [
+          "猪",
+          "龙",
+          "鼠",
+          "马"
+        ],
+        "5": [
+          "猪",
+          "龙",
+          "鼠",
+          "马",
+          "鸡"
+        ],
+        "6": [
+          "猪",
+          "龙",
+          "鼠",
+          "马",
+          "鸡",
+          "猴"
         ]
       },
       "adaptive": {
@@ -2026,62 +2026,62 @@
           "猪",
           "鼠",
           "龙",
-          "虎"
+          "马"
         ],
         "5": [
           "猪",
           "鼠",
           "龙",
-          "虎",
-          "蛇"
+          "马",
+          "鸡"
         ],
         "6": [
           "猪",
           "鼠",
           "龙",
-          "虎",
-          "蛇",
-          "马"
+          "马",
+          "鸡",
+          "猴"
         ],
         "weights_2": {
-          "omission": 0.2357338387028849,
-          "cold": 0.1537516670176177,
-          "hazard": 0.15150558012213095,
-          "transition": 0.07176949533235058,
-          "balanced": 0.20765775250930024,
-          "rebound": 0.17958166631571557
+          "omission": 0.2356015433181341,
+          "cold": 0.15366538056822165,
+          "hazard": 0.15198176078568917,
+          "transition": 0.07172921781830928,
+          "balanced": 0.20754121360925995,
+          "rebound": 0.17948088390038583
         },
         "weights_3": {
-          "omission": 0.20319227134306417,
-          "cold": 0.2871994119500156,
-          "hazard": 0.11806503552801997,
-          "transition": 0.013721166299135407,
-          "balanced": 0.175189891140747,
-          "rebound": 0.20263222373901785
+          "omission": 0.20307853769459505,
+          "cold": 0.28703865663809675,
+          "hazard": 0.1185586846248033,
+          "transition": 0.013713486094105281,
+          "balanced": 0.1750918313800945,
+          "rebound": 0.2025188035683051
         },
         "weights_4": {
-          "omission": 0.13756277201205214,
-          "cold": 0.26879812520923996,
-          "hazard": 0.1589889521258789,
-          "transition": 0.05667894208235676,
-          "balanced": 0.21630398393036485,
-          "rebound": 0.16166722464010722
+          "omission": 0.13710055603939167,
+          "cold": 0.26894218530180214,
+          "hazard": 0.15961010249882773,
+          "transition": 0.05617337710189586,
+          "balanced": 0.21641991022978496,
+          "rebound": 0.1617538688282977
         },
         "weights_5": {
-          "omission": 0.16315529586042307,
+          "omission": 0.1624969138342523,
           "cold": 0.2283351164513206,
-          "hazard": 0.12365237429018183,
-          "transition": 0.06373960990864984,
+          "hazard": 0.1243107563163526,
+          "transition": 0.06308122788247915,
           "balanced": 0.26257098181219635,
-          "rebound": 0.15854662167722813
+          "rebound": 0.15920500370339893
         },
         "weights_6": {
-          "omission": 0.3187814256137233,
-          "cold": 0.18438331854480985,
-          "hazard": 0.12380952380952337,
-          "transition": 0.023188405797101384,
-          "balanced": 0.17775805974563755,
-          "rebound": 0.17207926648920438
+          "omission": 0.33296151701059634,
+          "cold": 0.14457458015740285,
+          "hazard": 0.13069343744190334,
+          "transition": 0.0242919997521224,
+          "balanced": 0.18621800830389793,
+          "rebound": 0.18126045733407709
         }
       }
     }
@@ -2089,11 +2089,11 @@
   "fourByOverallEdge": [
     {
       "model": "hazard",
-      "tested": 276,
+      "tested": 277,
       "hits": 117,
-      "hitRate": 0.42391304347826086,
-      "theoreticalBaseline": 0.33281573498964756,
-      "edge": 0.0910973084886133,
+      "hitRate": 0.4223826714801444,
+      "theoreticalBaseline": 0.33279304501583984,
+      "edge": 0.08958962646430457,
       "recent100": 0.46,
       "recent50": 0.4,
       "recent30": 0.3333333333333333,
@@ -2110,22 +2110,22 @@
         "maxConsecutiveMisses": 7
       },
       "secondHalf": {
-        "tested": 138,
+        "tested": 139,
         "hits": 65,
-        "hitRate": 0.47101449275362317,
-        "theoreticalBaseline": 0.33466430050280915,
-        "edge": 0.13635019225081402,
+        "hitRate": 0.4676258992805755,
+        "theoreticalBaseline": 0.33460578475994646,
+        "edge": 0.13302011452062906,
         "recent100": 0.46,
         "recent50": 0.4,
         "recent30": 0.3333333333333333,
         "maxConsecutiveMisses": 5
       },
       "holdout231plus": {
-        "tested": 123,
+        "tested": 124,
         "hits": 57,
-        "hitRate": 0.4634146341463415,
-        "theoreticalBaseline": 0.3353243736518993,
-        "edge": 0.12809026049444217,
+        "hitRate": 0.4596774193548387,
+        "theoreticalBaseline": 0.3352534562211977,
+        "edge": 0.12442396313364101,
         "recent100": 0.46,
         "recent50": 0.4,
         "recent30": 0.3333333333333333,
@@ -2134,11 +2134,11 @@
     },
     {
       "model": "omission",
-      "tested": 276,
+      "tested": 277,
       "hits": 113,
-      "hitRate": 0.40942028985507245,
-      "theoreticalBaseline": 0.3311150547175384,
-      "edge": 0.07830523513753407,
+      "hitRate": 0.40794223826714804,
+      "theoreticalBaseline": 0.3311721800633603,
+      "edge": 0.07677005820378774,
       "recent100": 0.38,
       "recent50": 0.38,
       "recent30": 0.3333333333333333,
@@ -2155,22 +2155,22 @@
         "maxConsecutiveMisses": 6
       },
       "secondHalf": {
-        "tested": 138,
+        "tested": 139,
         "hits": 55,
-        "hitRate": 0.39855072463768115,
-        "theoreticalBaseline": 0.33259390712806786,
-        "edge": 0.0659568175096133,
+        "hitRate": 0.39568345323741005,
+        "theoreticalBaseline": 0.3326971076200257,
+        "edge": 0.06298634561738436,
         "recent100": 0.38,
         "recent50": 0.38,
         "recent30": 0.3333333333333333,
         "maxConsecutiveMisses": 6
       },
       "holdout231plus": {
-        "tested": 123,
+        "tested": 124,
         "hits": 52,
-        "hitRate": 0.42276422764227645,
-        "theoreticalBaseline": 0.3333333333333328,
-        "edge": 0.08943089430894363,
+        "hitRate": 0.41935483870967744,
+        "theoreticalBaseline": 0.3334430546412108,
+        "edge": 0.08591178406846661,
         "recent100": 0.38,
         "recent50": 0.38,
         "recent30": 0.3333333333333333,
@@ -2179,11 +2179,11 @@
     },
     {
       "model": "balanced",
-      "tested": 276,
+      "tested": 277,
       "hits": 113,
-      "hitRate": 0.40942028985507245,
-      "theoreticalBaseline": 0.33133688257911786,
-      "edge": 0.07808340727595459,
+      "hitRate": 0.40794223826714804,
+      "theoreticalBaseline": 0.3313195314226766,
+      "edge": 0.07662270684447142,
       "recent100": 0.39,
       "recent50": 0.44,
       "recent30": 0.43333333333333335,
@@ -2200,22 +2200,22 @@
         "maxConsecutiveMisses": 7
       },
       "secondHalf": {
-        "tested": 138,
+        "tested": 139,
         "hits": 58,
-        "hitRate": 0.42028985507246375,
-        "theoreticalBaseline": 0.33333333333333254,
-        "edge": 0.08695652173913121,
+        "hitRate": 0.4172661870503597,
+        "theoreticalBaseline": 0.33328439289384737,
+        "edge": 0.08398179415651236,
         "recent100": 0.39,
         "recent50": 0.44,
         "recent30": 0.43333333333333335,
         "maxConsecutiveMisses": 9
       },
       "holdout231plus": {
-        "tested": 123,
+        "tested": 124,
         "hits": 53,
-        "hitRate": 0.43089430894308944,
-        "theoreticalBaseline": 0.33416293346606885,
-        "edge": 0.0967313754770206,
+        "hitRate": 0.4274193548387097,
+        "theoreticalBaseline": 0.3341013824884787,
+        "edge": 0.09331797235023098,
         "recent100": 0.39,
         "recent50": 0.44,
         "recent30": 0.43333333333333335,
@@ -2224,11 +2224,11 @@
     },
     {
       "model": "ensemble",
-      "tested": 276,
+      "tested": 277,
       "hits": 111,
-      "hitRate": 0.40217391304347827,
-      "theoreticalBaseline": 0.3312629399585914,
-      "edge": 0.07091097308488686,
+      "hitRate": 0.4007220216606498,
+      "theoreticalBaseline": 0.3312458557430185,
+      "edge": 0.06947616591763128,
       "recent100": 0.38,
       "recent50": 0.44,
       "recent30": 0.43333333333333335,
@@ -2245,22 +2245,22 @@
         "maxConsecutiveMisses": 6
       },
       "secondHalf": {
-        "tested": 138,
+        "tested": 139,
         "hits": 56,
-        "hitRate": 0.4057971014492754,
-        "theoreticalBaseline": 0.33333333333333254,
-        "edge": 0.07246376811594285,
+        "hitRate": 0.4028776978417266,
+        "theoreticalBaseline": 0.33328439289384737,
+        "edge": 0.06959330494787924,
         "recent100": 0.38,
         "recent50": 0.44,
         "recent30": 0.43333333333333335,
         "maxConsecutiveMisses": 9
       },
       "holdout231plus": {
-        "tested": 123,
+        "tested": 124,
         "hits": 52,
-        "hitRate": 0.42276422764227645,
-        "theoreticalBaseline": 0.33416293346606885,
-        "edge": 0.0886012941762076,
+        "hitRate": 0.41935483870967744,
+        "theoreticalBaseline": 0.3341013824884787,
+        "edge": 0.08525345622119873,
         "recent100": 0.38,
         "recent50": 0.44,
         "recent30": 0.43333333333333335,
@@ -2269,11 +2269,11 @@
     },
     {
       "model": "adaptive",
-      "tested": 276,
+      "tested": 277,
       "hits": 108,
-      "hitRate": 0.391304347826087,
-      "theoreticalBaseline": 0.33118899733806484,
-      "edge": 0.060115350488022135,
+      "hitRate": 0.3898916967509025,
+      "theoreticalBaseline": 0.3311721800633603,
+      "edge": 0.05871951668754222,
       "recent100": 0.39,
       "recent50": 0.44,
       "recent30": 0.4,
@@ -2290,22 +2290,22 @@
         "maxConsecutiveMisses": 7
       },
       "secondHalf": {
-        "tested": 138,
+        "tested": 139,
         "hits": 55,
-        "hitRate": 0.39855072463768115,
-        "theoreticalBaseline": 0.3330375628512267,
-        "edge": 0.06551316178645444,
+        "hitRate": 0.39568345323741005,
+        "theoreticalBaseline": 0.33299075025693653,
+        "edge": 0.06269270298047352,
         "recent100": 0.39,
         "recent50": 0.44,
         "recent30": 0.4,
         "maxConsecutiveMisses": 9
       },
       "holdout231plus": {
-        "tested": 123,
+        "tested": 124,
         "hits": 51,
-        "hitRate": 0.4146341463414634,
-        "theoreticalBaseline": 0.33383109341297446,
-        "edge": 0.08080305292848894,
+        "hitRate": 0.4112903225806452,
+        "theoreticalBaseline": 0.33377221856484474,
+        "edge": 0.07751810401580045,
         "recent100": 0.39,
         "recent50": 0.44,
         "recent30": 0.4,
@@ -2314,11 +2314,11 @@
     },
     {
       "model": "rebound",
-      "tested": 276,
+      "tested": 277,
       "hits": 106,
-      "hitRate": 0.38405797101449274,
-      "theoreticalBaseline": 0.3317065956817504,
-      "edge": 0.05235137533274231,
+      "hitRate": 0.38267148014440433,
+      "theoreticalBaseline": 0.3316879098209675,
+      "edge": 0.05098357032343681,
       "recent100": 0.37,
       "recent50": 0.4,
       "recent30": 0.3333333333333333,
@@ -2335,22 +2335,22 @@
         "maxConsecutiveMisses": 9
       },
       "secondHalf": {
-        "tested": 138,
+        "tested": 139,
         "hits": 54,
-        "hitRate": 0.391304347826087,
-        "theoreticalBaseline": 0.3339248742975444,
-        "edge": 0.05737947352854256,
+        "hitRate": 0.38848920863309355,
+        "theoreticalBaseline": 0.3338716781676692,
+        "edge": 0.054617530465424335,
         "recent100": 0.37,
         "recent50": 0.4,
         "recent30": 0.3333333333333333,
         "maxConsecutiveMisses": 9
       },
       "holdout231plus": {
-        "tested": 123,
+        "tested": 124,
         "hits": 49,
-        "hitRate": 0.3983739837398374,
-        "theoreticalBaseline": 0.33482661357225774,
-        "edge": 0.06354737016757966,
+        "hitRate": 0.3951612903225806,
+        "theoreticalBaseline": 0.33475971033574675,
+        "edge": 0.060401579986833875,
         "recent100": 0.37,
         "recent50": 0.4,
         "recent30": 0.3333333333333333,
@@ -2359,11 +2359,11 @@
     },
     {
       "model": "cold",
-      "tested": 276,
+      "tested": 277,
       "hits": 104,
-      "hitRate": 0.37681159420289856,
-      "theoreticalBaseline": 0.331484767820171,
-      "edge": 0.04532682638272756,
+      "hitRate": 0.37545126353790614,
+      "theoreticalBaseline": 0.3314668827819931,
+      "edge": 0.043984380755913044,
       "recent100": 0.42,
       "recent50": 0.48,
       "recent30": 0.5,
@@ -2380,22 +2380,22 @@
         "maxConsecutiveMisses": 8
       },
       "secondHalf": {
-        "tested": 138,
+        "tested": 139,
         "hits": 54,
-        "hitRate": 0.391304347826087,
-        "theoreticalBaseline": 0.3333333333333325,
-        "edge": 0.05797101449275449,
+        "hitRate": 0.38848920863309355,
+        "theoreticalBaseline": 0.33328439289384737,
+        "edge": 0.05520481573924618,
         "recent100": 0.42,
         "recent50": 0.48,
         "recent30": 0.5,
         "maxConsecutiveMisses": 6
       },
       "holdout231plus": {
-        "tested": 123,
+        "tested": 124,
         "hits": 51,
-        "hitRate": 0.4146341463414634,
-        "theoreticalBaseline": 0.33416293346606873,
-        "edge": 0.08047121287539466,
+        "hitRate": 0.4112903225806452,
+        "theoreticalBaseline": 0.33410138248847865,
+        "edge": 0.07718894009216654,
         "recent100": 0.42,
         "recent50": 0.48,
         "recent30": 0.5,
@@ -2404,14 +2404,14 @@
     },
     {
       "model": "transition",
-      "tested": 276,
+      "tested": 277,
       "hits": 87,
-      "hitRate": 0.31521739130434784,
-      "theoreticalBaseline": 0.33370304643596505,
-      "edge": -0.018485655131617207,
-      "recent100": 0.31,
+      "hitRate": 0.3140794223826715,
+      "theoreticalBaseline": 0.3337508288513955,
+      "edge": -0.019671406468724006,
+      "recent100": 0.3,
       "recent50": 0.32,
-      "recent30": 0.3,
+      "recent30": 0.26666666666666666,
       "maxConsecutiveMisses": 12,
       "firstHalf": {
         "tested": 138,
@@ -2425,25 +2425,25 @@
         "maxConsecutiveMisses": 7
       },
       "secondHalf": {
-        "tested": 138,
+        "tested": 139,
         "hits": 43,
-        "hitRate": 0.3115942028985507,
-        "theoreticalBaseline": 0.33436853002070316,
-        "edge": -0.022774327122152438,
-        "recent100": 0.31,
+        "hitRate": 0.30935251798561153,
+        "theoreticalBaseline": 0.33445896344149095,
+        "edge": -0.025106445455879423,
+        "recent100": 0.3,
         "recent50": 0.32,
-        "recent30": 0.3,
+        "recent30": 0.26666666666666666,
         "maxConsecutiveMisses": 12
       },
       "holdout231plus": {
-        "tested": 123,
+        "tested": 124,
         "hits": 39,
-        "hitRate": 0.3170731707317073,
-        "theoreticalBaseline": 0.33416293346606873,
-        "edge": -0.017089762734361413,
-        "recent100": 0.31,
+        "hitRate": 0.31451612903225806,
+        "theoreticalBaseline": 0.33426596445029566,
+        "edge": -0.019749835418037598,
+        "recent100": 0.3,
         "recent50": 0.32,
-        "recent30": 0.3,
+        "recent30": 0.26666666666666666,
         "maxConsecutiveMisses": 12
       }
     }
@@ -2451,67 +2451,67 @@
   "fourByStability": [
     {
       "model": "ensemble",
-      "edge": 0.07091097308488686,
-      "holdoutEdge": 0.0886012941762076,
+      "edge": 0.06947616591763128,
+      "holdoutEdge": 0.08525345622119873,
       "recent30": 0.43333333333333335,
       "recent50": 0.44,
       "stability": 0.06935817805383077
     },
     {
       "model": "balanced",
-      "edge": 0.07808340727595459,
-      "holdoutEdge": 0.0967313754770206,
+      "edge": 0.07662270684447142,
+      "holdoutEdge": 0.09331797235023098,
       "recent30": 0.43333333333333335,
       "recent50": 0.44,
       "stability": 0.06921029281277785
     },
     {
       "model": "omission",
-      "edge": 0.07830523513753407,
-      "holdoutEdge": 0.08943089430894363,
+      "edge": 0.07677005820378774,
+      "holdoutEdge": 0.08591178406846661,
       "recent30": 0.3333333333333333,
       "recent50": 0.38,
-      "stability": 0.0659568175096133
+      "stability": 0.06298634561738436
     },
     {
       "model": "adaptive",
-      "edge": 0.060115350488022135,
-      "holdoutEdge": 0.08080305292848894,
+      "edge": 0.05871951668754222,
+      "holdoutEdge": 0.07751810401580045,
       "recent30": 0.4,
       "recent50": 0.44,
       "stability": 0.05471753918958944
     },
     {
       "model": "rebound",
-      "edge": 0.05235137533274231,
-      "holdoutEdge": 0.06354737016757966,
+      "edge": 0.05098357032343681,
+      "holdoutEdge": 0.060401579986833875,
       "recent30": 0.3333333333333333,
       "recent50": 0.4,
       "stability": 0.04732327713694229
     },
     {
       "model": "hazard",
-      "edge": 0.0910973084886133,
-      "holdoutEdge": 0.12809026049444217,
+      "edge": 0.08958962646430457,
+      "holdoutEdge": 0.12442396313364101,
       "recent30": 0.3333333333333333,
       "recent50": 0.4,
       "stability": 0.045844424726412925
     },
     {
       "model": "cold",
-      "edge": 0.04532682638272756,
-      "holdoutEdge": 0.08047121287539466,
+      "edge": 0.043984380755913044,
+      "holdoutEdge": 0.07718894009216654,
       "recent30": 0.5,
       "recent50": 0.48,
       "stability": 0.03268263827270096
     },
     {
       "model": "transition",
-      "edge": -0.018485655131617207,
-      "holdoutEdge": -0.017089762734361413,
-      "recent30": 0.3,
+      "edge": -0.019671406468724006,
+      "holdoutEdge": -0.019749835418037598,
+      "recent30": 0.26666666666666666,
       "recent50": 0.32,
-      "stability": -0.022774327122152438
+      "stability": -0.025106445455879423
     }
   ],
   "notes": [
