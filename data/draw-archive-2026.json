@@ -5,10 +5,10 @@
   "sourceHistory": "https://history.macaumarksix.com/history/macaujc2/y/2026",
   "sourceLatest": "https://macaumarksix.com/api/macaujc2.com",
   "createdAt": "2026-09-30T15:43:54.299Z",
-  "checkedAt": "2026-12-22T19:57:11.795Z",
-  "latestExpect": "2026356",
-  "count": 356,
-  "sha256": "5a981710803f2e447a3d1b9bd25c02bb82123431ed2954319c833394b592d368",
+  "checkedAt": "2026-12-23T19:38:29.283Z",
+  "latestExpect": "2026357",
+  "count": 357,
+  "sha256": "310a5cbb399cb362bb0a2d752e7b80acb68060dd8618cad57538492841c05e66",
   "draws": [
     {
       "schema": 1,
@@ -16029,6 +16029,51 @@
         "red"
       ],
       "archivedAt": "2026-12-22T19:57:11.795Z"
+    },
+    {
+      "schema": 1,
+      "year": 2026,
+      "expect": "2026357",
+      "period": 357,
+      "openTime": "2026-12-23T13:32:32.000Z",
+      "openTimeLocal": "2026-12-23 21:32:32",
+      "regular": [
+        2,
+        24,
+        25,
+        27,
+        14,
+        44
+      ],
+      "special": 45,
+      "regularZodiac": [
+        "蛇",
+        "羊",
+        "馬",
+        "龍",
+        "蛇",
+        "豬"
+      ],
+      "specialZodiac": "狗",
+      "zodiac": [
+        "蛇",
+        "羊",
+        "馬",
+        "龍",
+        "蛇",
+        "豬",
+        "狗"
+      ],
+      "wave": [
+        "red",
+        "red",
+        "blue",
+        "green",
+        "blue",
+        "green",
+        "red"
+      ],
+      "archivedAt": "2026-12-23T19:38:29.283Z"
     }
   ]
 }
