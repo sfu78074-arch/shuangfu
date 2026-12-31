@@ -20917,10 +20917,23 @@
       ],
       "special": 42,
       "openTime": "2026-12-30T13:32:32.000Z"
+    },
+    {
+      "period": 365,
+      "regular": [
+        38,
+        7,
+        35,
+        19,
+        42,
+        36
+      ],
+      "special": 41,
+      "openTime": "2026-12-31T13:32:32.000Z"
     }
   ],
-  "checkedAt": "2026-12-31T10:46:26.557Z",
-  "latest": 364,
-  "status": "recorded",
+  "checkedAt": "2026-12-31T18:41:26.982Z",
+  "latest": 365,
+  "status": "year-complete",
   "startedAt": "2026-09-28T13:49:56.589Z"
 }
