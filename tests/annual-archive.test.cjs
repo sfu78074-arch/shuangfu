@@ -1,0 +1,20 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),os=require('node:os'),path=require('node:path');
+const A=require('../server/annual-archive.cjs');
+const date=(y,p)=>new Date(Date.UTC(y,0,p)).toISOString().slice(0,10);
+const row=(y,p)=>({expect:String(y*1000+p),openCode:'1,2,3,4,5,6,7',zodiac:'马,蛇,龙,兔,虎,牛,鼠',wave:'红,蓝,绿,红,蓝,绿,红',openTime:date(y,p)+' 21:32:32'});
+const now=Date.parse('2027-01-02T11:00:00Z');
+test('2027 first issue is accepted and previous year ignored',()=>{const h=A.normalize([row(2026,365),row(2027,1)],2027);assert.equal(h.length,1);assert.equal(h[0].expect,'2027001');A.confirm(h,h,2027,now);});
+test('leap year, invalid date, duplicate conflict and overlapping mismatch',()=>{assert.equal(A.days(2028),366);assert.equal(A.days(2027),365);assert.equal(A.normalize([row(2028,366)],2028)[0].period,366);assert.throws(()=>A.normalize([row(2027,366)],2027),/异常/);assert.throws(()=>A.normalize([row(2027,1),{...row(2027,1),openCode:'1,2,3,4,5,6,8'}],2027),/冲突/);const h=A.normalize([row(2027,1)],2027);assert.throws(()=>A.confirm(h,A.normalize([{...row(2027,1),openCode:'1,2,3,4,5,6,8'}],2027),2027,now),/未同步/);});
+test('cross-year run creates separate archive and ledger, never overwrites 2026 or invents forecasts',async()=>{const root=fs.mkdtempSync(path.join(os.tmpdir(),'annual-audit-'));try{
+const old=path.join(root,'server-ledger.json');fs.writeFileSync(old,'OLD-IMMUTABLE');const oldDraw=path.join(root,'draw-archive-2026.json');fs.writeFileSync(oldDraw,'OLD-DRAWS');
+const fetchJSON=async()=>[row(2027,1)],a=await A.run('draws',now,fetchJSON,root),b=await A.run('predictions',now,fetchJSON,root);
+assert.equal(a.latest,'2027001');assert.equal(b.status,'year-model-not-validated');assert.equal(b.entries,0);
+assert.equal(fs.readFileSync(old,'utf8'),'OLD-IMMUTABLE');assert.equal(fs.readFileSync(oldDraw,'utf8'),'OLD-DRAWS');
+const current=path.join(root,'server-ledger-2027.json'),bytes=fs.readFileSync(current,'utf8');await A.run('predictions',now+10000,fetchJSON,root);assert.equal(fs.readFileSync(current,'utf8'),bytes);
+assert.deepEqual(JSON.parse(bytes).entries,[]);
+const changed=async()=>[{...row(2027,1),openCode:'1,2,3,4,5,6,8'}];await assert.rejects(A.run('draws',now,changed,root),/拒绝覆盖/);await assert.rejects(A.run('predictions',now,changed,root),/拒绝覆盖/);
+assert.equal(fs.readFileSync(current,'utf8'),bytes);
+}finally{fs.rmSync(root,{recursive:true,force:true});}});
+test('January 1 before first draw waits without creating fabricated records',async()=>{const result=await A.run('draws',Date.parse('2027-01-01T00:00:00Z'),async()=>[row(2026,365)]);assert.equal(result.status,'awaiting-first-draw');});
+test('rejects gaps and old latest data after new year',async()=>{await assert.rejects(A.run('draws',now,async()=>[row(2027,2)]),/缺期/);await assert.rejects(A.run('draws',now,async()=>[row(2026,365)]),/当前年度/);});
