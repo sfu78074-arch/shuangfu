@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "year": 2027,
+  "checkedAt": "2027-01-02T13:25:42.629Z",
+  "latest": 1,
+  "status": "year-model-not-validated",
+  "modelStatus": "paused: legacy S4.5/S4.6 need cross-year validation; no advance predictions created",
+  "target": 2,
+  "startedAt": null,
+  "entries": [],
+  "draws": [
+    {
+      "period": 1,
+      "regular": [
+        19,
+        34,
+        39,
+        27,
+        13,
+        28
+      ],
+      "special": 43,
+      "openTime": "2027-01-01T13:32:32.000Z"
+    }
+  ]
+}
